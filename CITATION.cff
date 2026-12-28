@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this kit, please cite the paper that defines its score."
 title: "Teaching Signal: open audit kit for the pedagogical decisions of AI tutors"
 type: software
-version: 0.1.0.dev0
+version: 0.1.0
+date-released: 2026-12-28
 authors:
   - given-names: Daniel
     family-names: Domínguez Figaredo

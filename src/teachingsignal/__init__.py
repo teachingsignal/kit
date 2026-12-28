@@ -5,7 +5,7 @@ from .baselines import optimum, random_baseline
 from .framework import AuditError, Decision, Derived, Framework
 from .sequence import entropy, repetition
 
-__version__ = "0.1.0.dev0"
+__version__ = "0.1.0"
 
 __all__ = [
     "AuditError",
