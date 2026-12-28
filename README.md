@@ -95,7 +95,15 @@ Start with [CONTRIBUTING.md](CONTRIBUTING.md). You do not need to write code.
 
 ## Cite
 
+The paper that defines the score:
+
 > Domínguez Figaredo, D., & Fernández De la Cruz, R. (2026). *The learner who does not learn: when optimizing a pedagogical metric degrades LLM tutoring*. arXiv:2610.12125.
+
+The kit:
+
+> Domínguez Figaredo, D., & Fernández De la Cruz, R. (2026). *Teaching Signal: open audit kit for the pedagogical decisions of AI tutors* (version 0.1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25730697
+
+To cite the kit in general, not one version, use https://doi.org/10.5281/zenodo.25730696.
 
 ## License
 
