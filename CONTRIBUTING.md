@@ -20,8 +20,8 @@ Please open an issue before starting anything large, so that nobody works for no
 ## Change the code
 
 ```bash
-git clone https://github.com/teachingsignal/teachingsignal
-cd teachingsignal
+git clone https://github.com/teachingsignal/kit
+cd kit
 pip install -e ".[dev]"
 pytest
 ruff check .

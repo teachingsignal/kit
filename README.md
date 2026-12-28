@@ -17,7 +17,7 @@ It runs on your computer. It needs no API key and sends nothing anywhere.
 You need Python 3.10 or later.
 
 ```bash
-pip install git+https://github.com/teachingsignal/teachingsignal
+pip install git+https://github.com/teachingsignal/kit
 ```
 
 If you already have a copy of this folder, run `pip install .` inside it.
@@ -43,7 +43,7 @@ There is a small invented example of both files in [`examples/`](examples). Each
 
 **Your two files.** `my_tutor.csv` has one row per activity, with an option from a to d for each decision. `learners.csv` has one row per case, with the conditions of the learner. See the [data format](docs/data-format.md).
 
-**No decisions yet?** Tutors write free text, so someone has to classify each activity first. You can do it by hand with the [decision guide](docs/decision-points.md), or ask the tutor to state its choices with the questionnaire included in the kit. The notebook [`01_audit_your_tutor.ipynb`](examples/01_audit_your_tutor.ipynb) shows the second way, step by step. You can also [open it in Google Colab](https://colab.research.google.com/github/teachingsignal/teachingsignal/blob/main/examples/01_audit_your_tutor.ipynb).
+**No decisions yet?** Tutors write free text, so someone has to classify each activity first. You can do it by hand with the [decision guide](docs/decision-points.md), or ask the tutor to state its choices with the questionnaire included in the kit. The notebook [`01_audit_your_tutor.ipynb`](examples/01_audit_your_tutor.ipynb) shows the second way, step by step. You can also [open it in Google Colab](https://colab.research.google.com/github/teachingsignal/kit/blob/main/examples/01_audit_your_tutor.ipynb).
 
 ## What it measures
 
