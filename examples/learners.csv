@@ -1,0 +1,5 @@
+case_id,subject,bloom,knowledge_state,learning_stage,learning_context
+ana,Biology,Understand,novice,conceptual_orientation,autonomous
+ben,Mathematics,Apply,novice,skill_building,guided
+chloe,Ethics,Evaluate,informed,comprehensive_mastery,collaborative
+diego,Computer Science,Analyze,misinformed,competency_development,autonomous

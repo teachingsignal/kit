@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this kit, please cite the paper that defines its score."
+title: "Teaching Signal: open audit kit for the pedagogical decisions of AI tutors"
+type: software
+version: 0.1.0.dev0
+authors:
+  - given-names: Daniel
+    family-names: Domínguez Figaredo
+  - given-names: Rafael
+    family-names: Fernández De la Cruz
+url: "https://teachingsignal.com"
+license: MIT
+preferred-citation:
+  type: article
+  title: "The learner who does not learn: when optimizing a pedagogical metric degrades LLM tutoring"
+  authors:
+    - given-names: Daniel
+      family-names: Domínguez Figaredo
+    - given-names: Rafael
+      family-names: Fernández De la Cruz
+  journal: "arXiv preprint arXiv:2610.12125"
+  year: 2026
+  url: "https://arxiv.org/abs/2610.12125"

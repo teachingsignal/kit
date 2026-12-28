@@ -1,0 +1,12 @@
+# Changelog
+
+## 0.1.0 (not released yet)
+
+First version.
+
+- `audit()`: score of each decision, next to the score of choosing at random.
+- Repetition and entropy across the steps of a case, with plain-language warnings.
+- Best-scoring options for each case, including ties.
+- Tutoring domain: five decisions, five learner conditions, eleven scoring tables, a questionnaire and a case template.
+- Reference data from arXiv:2610.12125: 2,000 cases, with conditions, option letters and scores only.
+- Two example notebooks.

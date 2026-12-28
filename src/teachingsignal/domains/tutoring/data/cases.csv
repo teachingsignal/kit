@@ -1,0 +1,2001 @@
+case_id,subject,subject_family,bloom,bloom_band,knowledge_state,learning_stage,learning_context
+P0001,Literature,humanistic,Understand,RU,informed,skill_building,collaborative
+P0002,Art History,humanistic,Analyze,AA,misinformed,comprehensive_mastery,collaborative
+P0003,Literature,humanistic,Remember,RU,informed,conceptual_orientation,autonomous
+P0004,Literature,humanistic,Analyze,AA,misinformed,competency_development,autonomous
+P0005,Ethics,humanistic,Analyze,AA,misinformed,conceptual_orientation,guided
+P0006,Ethics,humanistic,Analyze,AA,misinformed,competency_development,autonomous
+P0007,Psychology,natural,Analyze,AA,misinformed,comprehensive_mastery,collaborative
+P0008,Psychology,natural,Remember,RU,novice,conceptual_orientation,guided
+P0009,History,humanistic,Analyze,AA,misinformed,conceptual_orientation,collaborative
+P0010,Ethics,humanistic,Analyze,AA,novice,skill_building,guided
+P0011,Computer Science,formal,Analyze,AA,misinformed,competency_development,collaborative
+P0012,Ethics,humanistic,Evaluate,EC,novice,skill_building,autonomous
+P0013,Psychology,natural,Remember,RU,novice,skill_building,collaborative
+P0014,Ethics,humanistic,Evaluate,EC,misinformed,competency_development,guided
+P0015,Physics,formal,Apply,AA,novice,competency_development,collaborative
+P0016,Computer Science,formal,Remember,RU,informed,conceptual_orientation,autonomous
+P0017,History,humanistic,Analyze,AA,novice,competency_development,autonomous
+P0018,Art History,humanistic,Evaluate,EC,misinformed,skill_building,guided
+P0019,History,humanistic,Understand,RU,misinformed,comprehensive_mastery,guided
+P0020,Ethics,humanistic,Understand,RU,misinformed,competency_development,collaborative
+P0021,Biology,natural,Understand,RU,informed,conceptual_orientation,guided
+P0022,Ethics,humanistic,Remember,RU,misinformed,skill_building,autonomous
+P0023,Computer Science,formal,Analyze,AA,misinformed,skill_building,guided
+P0024,Physics,formal,Evaluate,EC,novice,conceptual_orientation,guided
+P0025,Mathematics,formal,Create,EC,misinformed,conceptual_orientation,collaborative
+P0026,Psychology,natural,Analyze,AA,novice,skill_building,collaborative
+P0027,Computer Science,formal,Create,EC,informed,competency_development,collaborative
+P0028,Art History,humanistic,Create,EC,novice,skill_building,autonomous
+P0029,Sociology,applied,Analyze,AA,misinformed,skill_building,autonomous
+P0030,Biology,natural,Apply,AA,informed,comprehensive_mastery,autonomous
+P0031,Psychology,natural,Analyze,AA,informed,skill_building,collaborative
+P0032,History,humanistic,Remember,RU,informed,skill_building,collaborative
+P0033,Computer Science,formal,Understand,RU,misinformed,skill_building,guided
+P0034,Biology,natural,Evaluate,EC,misinformed,competency_development,collaborative
+P0035,Mathematics,formal,Evaluate,EC,novice,competency_development,guided
+P0036,Ethics,humanistic,Analyze,AA,informed,skill_building,collaborative
+P0037,History,humanistic,Understand,RU,misinformed,conceptual_orientation,collaborative
+P0038,Biology,natural,Create,EC,novice,comprehensive_mastery,autonomous
+P0039,Psychology,natural,Understand,RU,novice,competency_development,autonomous
+P0040,History,humanistic,Create,EC,misinformed,competency_development,collaborative
+P0041,Art History,humanistic,Understand,RU,informed,competency_development,collaborative
+P0042,Computer Science,formal,Apply,AA,informed,skill_building,collaborative
+P0043,Mathematics,formal,Understand,RU,misinformed,comprehensive_mastery,collaborative
+P0044,Biology,natural,Evaluate,EC,novice,competency_development,guided
+P0045,Physics,formal,Create,EC,misinformed,conceptual_orientation,guided
+P0046,Art History,humanistic,Create,EC,misinformed,skill_building,guided
+P0047,Biology,natural,Evaluate,EC,novice,skill_building,autonomous
+P0048,Sociology,applied,Remember,RU,novice,skill_building,guided
+P0049,History,humanistic,Create,EC,novice,conceptual_orientation,autonomous
+P0050,Art History,humanistic,Evaluate,EC,novice,comprehensive_mastery,autonomous
+P0051,Mathematics,formal,Analyze,AA,informed,comprehensive_mastery,guided
+P0052,Sociology,applied,Apply,AA,misinformed,conceptual_orientation,collaborative
+P0053,Psychology,natural,Apply,AA,informed,skill_building,autonomous
+P0054,Literature,humanistic,Apply,AA,novice,comprehensive_mastery,autonomous
+P0055,Art History,humanistic,Analyze,AA,novice,competency_development,guided
+P0056,Sociology,applied,Apply,AA,misinformed,comprehensive_mastery,collaborative
+P0057,Biology,natural,Analyze,AA,misinformed,comprehensive_mastery,guided
+P0058,Art History,humanistic,Remember,RU,novice,competency_development,autonomous
+P0059,Biology,natural,Remember,RU,novice,comprehensive_mastery,guided
+P0060,Literature,humanistic,Evaluate,EC,informed,comprehensive_mastery,collaborative
+P0061,Psychology,natural,Apply,AA,misinformed,competency_development,guided
+P0062,Literature,humanistic,Analyze,AA,informed,competency_development,collaborative
+P0063,Mathematics,formal,Create,EC,misinformed,comprehensive_mastery,autonomous
+P0064,Art History,humanistic,Evaluate,EC,informed,competency_development,collaborative
+P0065,Mathematics,formal,Understand,RU,informed,skill_building,autonomous
+P0066,Ethics,humanistic,Remember,RU,novice,skill_building,collaborative
+P0067,Mathematics,formal,Apply,AA,misinformed,conceptual_orientation,autonomous
+P0068,Mathematics,formal,Understand,RU,misinformed,competency_development,autonomous
+P0069,Psychology,natural,Remember,RU,misinformed,competency_development,autonomous
+P0070,Ethics,humanistic,Create,EC,novice,skill_building,autonomous
+P0071,Physics,formal,Apply,AA,informed,comprehensive_mastery,autonomous
+P0072,Computer Science,formal,Apply,AA,informed,conceptual_orientation,collaborative
+P0073,Literature,humanistic,Analyze,AA,misinformed,skill_building,collaborative
+P0074,Psychology,natural,Apply,AA,novice,skill_building,guided
+P0075,History,humanistic,Create,EC,novice,competency_development,autonomous
+P0076,Art History,humanistic,Understand,RU,novice,competency_development,guided
+P0077,History,humanistic,Understand,RU,informed,competency_development,guided
+P0078,Psychology,natural,Create,EC,misinformed,conceptual_orientation,collaborative
+P0079,Physics,formal,Evaluate,EC,informed,competency_development,autonomous
+P0080,Psychology,natural,Understand,RU,informed,comprehensive_mastery,guided
+P0081,Psychology,natural,Apply,AA,informed,competency_development,guided
+P0082,Psychology,natural,Analyze,AA,novice,competency_development,guided
+P0083,Sociology,applied,Apply,AA,misinformed,skill_building,collaborative
+P0084,Psychology,natural,Evaluate,EC,misinformed,competency_development,collaborative
+P0085,Computer Science,formal,Create,EC,misinformed,skill_building,guided
+P0086,Physics,formal,Analyze,AA,informed,skill_building,guided
+P0087,Art History,humanistic,Analyze,AA,informed,competency_development,guided
+P0088,History,humanistic,Analyze,AA,novice,conceptual_orientation,collaborative
+P0089,Computer Science,formal,Evaluate,EC,misinformed,competency_development,guided
+P0090,Art History,humanistic,Analyze,AA,misinformed,skill_building,guided
+P0091,Art History,humanistic,Apply,AA,misinformed,conceptual_orientation,guided
+P0092,Literature,humanistic,Understand,RU,informed,competency_development,guided
+P0093,Art History,humanistic,Understand,RU,novice,competency_development,autonomous
+P0094,History,humanistic,Create,EC,misinformed,competency_development,guided
+P0095,Biology,natural,Create,EC,novice,skill_building,autonomous
+P0096,Psychology,natural,Apply,AA,informed,conceptual_orientation,autonomous
+P0097,Mathematics,formal,Remember,RU,informed,comprehensive_mastery,collaborative
+P0098,Physics,formal,Evaluate,EC,novice,conceptual_orientation,autonomous
+P0099,Mathematics,formal,Evaluate,EC,novice,conceptual_orientation,autonomous
+P0100,Art History,humanistic,Analyze,AA,informed,comprehensive_mastery,collaborative
+P0101,Psychology,natural,Remember,RU,informed,competency_development,autonomous
+P0102,History,humanistic,Evaluate,EC,novice,competency_development,guided
+P0103,Psychology,natural,Remember,RU,informed,skill_building,guided
+P0104,Ethics,humanistic,Understand,RU,novice,comprehensive_mastery,guided
+P0105,Art History,humanistic,Create,EC,informed,conceptual_orientation,guided
+P0106,Psychology,natural,Remember,RU,novice,conceptual_orientation,autonomous
+P0107,Art History,humanistic,Understand,RU,novice,skill_building,guided
+P0108,Sociology,applied,Remember,RU,novice,conceptual_orientation,collaborative
+P0109,Biology,natural,Evaluate,EC,informed,skill_building,autonomous
+P0110,Sociology,applied,Create,EC,misinformed,skill_building,collaborative
+P0111,Psychology,natural,Understand,RU,informed,conceptual_orientation,autonomous
+P0112,Psychology,natural,Remember,RU,informed,skill_building,collaborative
+P0113,Computer Science,formal,Create,EC,misinformed,conceptual_orientation,guided
+P0114,Computer Science,formal,Remember,RU,novice,conceptual_orientation,guided
+P0115,History,humanistic,Analyze,AA,novice,skill_building,guided
+P0116,Art History,humanistic,Remember,RU,misinformed,competency_development,autonomous
+P0117,History,humanistic,Create,EC,misinformed,comprehensive_mastery,guided
+P0118,Ethics,humanistic,Apply,AA,misinformed,conceptual_orientation,autonomous
+P0119,Physics,formal,Understand,RU,novice,conceptual_orientation,guided
+P0120,Sociology,applied,Evaluate,EC,novice,comprehensive_mastery,collaborative
+P0121,History,humanistic,Analyze,AA,informed,comprehensive_mastery,autonomous
+P0122,Biology,natural,Understand,RU,novice,competency_development,autonomous
+P0123,Ethics,humanistic,Remember,RU,novice,competency_development,guided
+P0124,Biology,natural,Evaluate,EC,novice,competency_development,autonomous
+P0125,Physics,formal,Analyze,AA,informed,conceptual_orientation,collaborative
+P0126,Ethics,humanistic,Understand,RU,informed,comprehensive_mastery,guided
+P0127,Art History,humanistic,Analyze,AA,informed,comprehensive_mastery,guided
+P0128,Biology,natural,Evaluate,EC,informed,conceptual_orientation,collaborative
+P0129,Sociology,applied,Evaluate,EC,informed,conceptual_orientation,guided
+P0130,Psychology,natural,Analyze,AA,misinformed,skill_building,collaborative
+P0131,Sociology,applied,Apply,AA,novice,competency_development,guided
+P0132,Literature,humanistic,Remember,RU,misinformed,comprehensive_mastery,guided
+P0133,Literature,humanistic,Remember,RU,misinformed,skill_building,guided
+P0134,Ethics,humanistic,Apply,AA,informed,conceptual_orientation,autonomous
+P0135,Sociology,applied,Create,EC,misinformed,conceptual_orientation,guided
+P0136,Sociology,applied,Create,EC,informed,competency_development,guided
+P0137,Physics,formal,Understand,RU,informed,comprehensive_mastery,guided
+P0138,Biology,natural,Remember,RU,novice,conceptual_orientation,guided
+P0139,Mathematics,formal,Analyze,AA,misinformed,skill_building,collaborative
+P0140,Art History,humanistic,Apply,AA,misinformed,comprehensive_mastery,guided
+P0141,Biology,natural,Analyze,AA,misinformed,competency_development,guided
+P0142,Physics,formal,Remember,RU,misinformed,skill_building,collaborative
+P0143,Psychology,natural,Understand,RU,novice,conceptual_orientation,autonomous
+P0144,History,humanistic,Evaluate,EC,novice,skill_building,autonomous
+P0145,Mathematics,formal,Apply,AA,novice,competency_development,guided
+P0146,Literature,humanistic,Analyze,AA,informed,conceptual_orientation,collaborative
+P0147,Physics,formal,Create,EC,misinformed,conceptual_orientation,autonomous
+P0148,Physics,formal,Understand,RU,misinformed,competency_development,guided
+P0149,Art History,humanistic,Remember,RU,novice,conceptual_orientation,collaborative
+P0150,Mathematics,formal,Analyze,AA,novice,conceptual_orientation,autonomous
+P0151,Literature,humanistic,Remember,RU,informed,competency_development,collaborative
+P0152,Biology,natural,Remember,RU,misinformed,skill_building,autonomous
+P0153,Psychology,natural,Analyze,AA,novice,skill_building,guided
+P0154,Psychology,natural,Apply,AA,novice,skill_building,autonomous
+P0155,History,humanistic,Evaluate,EC,novice,skill_building,collaborative
+P0156,Biology,natural,Apply,AA,misinformed,competency_development,autonomous
+P0157,Literature,humanistic,Create,EC,informed,competency_development,autonomous
+P0158,History,humanistic,Analyze,AA,novice,competency_development,collaborative
+P0159,Computer Science,formal,Remember,RU,informed,skill_building,guided
+P0160,Art History,humanistic,Evaluate,EC,novice,conceptual_orientation,autonomous
+P0161,Mathematics,formal,Remember,RU,novice,comprehensive_mastery,collaborative
+P0162,Physics,formal,Create,EC,informed,comprehensive_mastery,collaborative
+P0163,Ethics,humanistic,Remember,RU,misinformed,competency_development,autonomous
+P0164,Psychology,natural,Create,EC,misinformed,competency_development,collaborative
+P0165,Literature,humanistic,Understand,RU,misinformed,competency_development,guided
+P0166,Mathematics,formal,Remember,RU,misinformed,conceptual_orientation,autonomous
+P0167,Biology,natural,Understand,RU,novice,skill_building,collaborative
+P0168,Ethics,humanistic,Apply,AA,novice,skill_building,autonomous
+P0169,Biology,natural,Evaluate,EC,novice,comprehensive_mastery,guided
+P0170,Literature,humanistic,Apply,AA,informed,competency_development,autonomous
+P0171,Psychology,natural,Understand,RU,novice,competency_development,guided
+P0172,Sociology,applied,Remember,RU,novice,skill_building,collaborative
+P0173,Sociology,applied,Evaluate,EC,novice,skill_building,collaborative
+P0174,Physics,formal,Create,EC,informed,skill_building,collaborative
+P0175,Mathematics,formal,Analyze,AA,informed,competency_development,collaborative
+P0176,Sociology,applied,Apply,AA,novice,comprehensive_mastery,autonomous
+P0177,Computer Science,formal,Apply,AA,informed,skill_building,autonomous
+P0178,Physics,formal,Create,EC,misinformed,conceptual_orientation,collaborative
+P0179,Computer Science,formal,Analyze,AA,informed,conceptual_orientation,autonomous
+P0180,Sociology,applied,Apply,AA,misinformed,conceptual_orientation,guided
+P0181,Psychology,natural,Evaluate,EC,informed,comprehensive_mastery,guided
+P0182,Psychology,natural,Evaluate,EC,misinformed,conceptual_orientation,autonomous
+P0183,Physics,formal,Apply,AA,misinformed,comprehensive_mastery,collaborative
+P0184,Sociology,applied,Create,EC,novice,conceptual_orientation,autonomous
+P0185,Computer Science,formal,Apply,AA,misinformed,skill_building,collaborative
+P0186,Art History,humanistic,Apply,AA,informed,competency_development,autonomous
+P0187,Psychology,natural,Evaluate,EC,informed,comprehensive_mastery,autonomous
+P0188,Biology,natural,Remember,RU,informed,skill_building,guided
+P0189,Biology,natural,Create,EC,novice,competency_development,collaborative
+P0190,Computer Science,formal,Apply,AA,informed,conceptual_orientation,guided
+P0191,Sociology,applied,Apply,AA,misinformed,competency_development,autonomous
+P0192,History,humanistic,Understand,RU,misinformed,comprehensive_mastery,autonomous
+P0193,Physics,formal,Understand,RU,misinformed,competency_development,autonomous
+P0194,Physics,formal,Analyze,AA,misinformed,competency_development,collaborative
+P0195,Psychology,natural,Analyze,AA,informed,conceptual_orientation,collaborative
+P0196,Psychology,natural,Create,EC,novice,competency_development,guided
+P0197,Art History,humanistic,Create,EC,misinformed,comprehensive_mastery,autonomous
+P0198,Computer Science,formal,Remember,RU,misinformed,comprehensive_mastery,collaborative
+P0199,Sociology,applied,Remember,RU,informed,comprehensive_mastery,guided
+P0200,Art History,humanistic,Remember,RU,informed,competency_development,collaborative
+P0201,Computer Science,formal,Apply,AA,misinformed,comprehensive_mastery,collaborative
+P0202,Computer Science,formal,Remember,RU,informed,competency_development,collaborative
+P0203,Computer Science,formal,Analyze,AA,informed,competency_development,collaborative
+P0204,Sociology,applied,Apply,AA,informed,competency_development,collaborative
+P0205,Biology,natural,Apply,AA,informed,comprehensive_mastery,guided
+P0206,Psychology,natural,Analyze,AA,misinformed,comprehensive_mastery,guided
+P0207,Mathematics,formal,Create,EC,novice,conceptual_orientation,collaborative
+P0208,Mathematics,formal,Analyze,AA,novice,competency_development,collaborative
+P0209,Ethics,humanistic,Evaluate,EC,novice,comprehensive_mastery,guided
+P0210,Sociology,applied,Understand,RU,novice,competency_development,collaborative
+P0211,Art History,humanistic,Evaluate,EC,novice,conceptual_orientation,collaborative
+P0212,Literature,humanistic,Apply,AA,misinformed,competency_development,collaborative
+P0213,Physics,formal,Apply,AA,novice,competency_development,autonomous
+P0214,Mathematics,formal,Remember,RU,novice,skill_building,autonomous
+P0215,Literature,humanistic,Create,EC,novice,skill_building,collaborative
+P0216,Mathematics,formal,Create,EC,informed,comprehensive_mastery,guided
+P0217,Sociology,applied,Understand,RU,informed,competency_development,collaborative
+P0218,Biology,natural,Understand,RU,misinformed,comprehensive_mastery,guided
+P0219,History,humanistic,Remember,RU,misinformed,conceptual_orientation,guided
+P0220,Mathematics,formal,Create,EC,informed,competency_development,autonomous
+P0221,Computer Science,formal,Analyze,AA,novice,conceptual_orientation,autonomous
+P0222,History,humanistic,Apply,AA,misinformed,skill_building,collaborative
+P0223,Biology,natural,Evaluate,EC,misinformed,conceptual_orientation,guided
+P0224,History,humanistic,Apply,AA,novice,comprehensive_mastery,guided
+P0225,Literature,humanistic,Analyze,AA,novice,comprehensive_mastery,autonomous
+P0226,Literature,humanistic,Understand,RU,novice,skill_building,collaborative
+P0227,Biology,natural,Apply,AA,misinformed,skill_building,guided
+P0228,Mathematics,formal,Understand,RU,informed,competency_development,guided
+P0229,Biology,natural,Remember,RU,novice,skill_building,autonomous
+P0230,Biology,natural,Understand,RU,misinformed,conceptual_orientation,collaborative
+P0231,Art History,humanistic,Analyze,AA,novice,skill_building,autonomous
+P0232,Ethics,humanistic,Remember,RU,informed,competency_development,collaborative
+P0233,Psychology,natural,Evaluate,EC,novice,comprehensive_mastery,collaborative
+P0234,Mathematics,formal,Remember,RU,novice,conceptual_orientation,guided
+P0235,Mathematics,formal,Create,EC,misinformed,skill_building,guided
+P0236,Psychology,natural,Create,EC,misinformed,competency_development,guided
+P0237,History,humanistic,Analyze,AA,misinformed,conceptual_orientation,guided
+P0238,Physics,formal,Remember,RU,informed,skill_building,collaborative
+P0239,Mathematics,formal,Apply,AA,novice,skill_building,collaborative
+P0240,History,humanistic,Apply,AA,informed,comprehensive_mastery,collaborative
+P0241,Biology,natural,Analyze,AA,informed,conceptual_orientation,guided
+P0242,Mathematics,formal,Create,EC,novice,conceptual_orientation,guided
+P0243,Psychology,natural,Create,EC,novice,competency_development,autonomous
+P0244,Physics,formal,Create,EC,informed,skill_building,autonomous
+P0245,Art History,humanistic,Remember,RU,misinformed,skill_building,autonomous
+P0246,Biology,natural,Analyze,AA,informed,conceptual_orientation,collaborative
+P0247,Ethics,humanistic,Create,EC,misinformed,comprehensive_mastery,guided
+P0248,Computer Science,formal,Understand,RU,misinformed,competency_development,guided
+P0249,Psychology,natural,Analyze,AA,novice,conceptual_orientation,autonomous
+P0250,History,humanistic,Understand,RU,informed,conceptual_orientation,guided
+P0251,Ethics,humanistic,Understand,RU,informed,competency_development,collaborative
+P0252,Mathematics,formal,Apply,AA,informed,comprehensive_mastery,collaborative
+P0253,Literature,humanistic,Understand,RU,informed,comprehensive_mastery,autonomous
+P0254,Biology,natural,Remember,RU,misinformed,competency_development,autonomous
+P0255,Literature,humanistic,Create,EC,informed,comprehensive_mastery,collaborative
+P0256,Mathematics,formal,Create,EC,informed,conceptual_orientation,collaborative
+P0257,Art History,humanistic,Create,EC,misinformed,competency_development,guided
+P0258,Art History,humanistic,Understand,RU,misinformed,competency_development,guided
+P0259,History,humanistic,Understand,RU,informed,comprehensive_mastery,collaborative
+P0260,History,humanistic,Remember,RU,informed,conceptual_orientation,guided
+P0261,Mathematics,formal,Remember,RU,informed,competency_development,autonomous
+P0262,Mathematics,formal,Create,EC,informed,conceptual_orientation,autonomous
+P0263,Mathematics,formal,Remember,RU,informed,comprehensive_mastery,autonomous
+P0264,Biology,natural,Apply,AA,novice,competency_development,autonomous
+P0265,Sociology,applied,Understand,RU,novice,comprehensive_mastery,autonomous
+P0266,Mathematics,formal,Apply,AA,novice,skill_building,autonomous
+P0267,Mathematics,formal,Remember,RU,misinformed,conceptual_orientation,guided
+P0268,History,humanistic,Evaluate,EC,misinformed,skill_building,autonomous
+P0269,Computer Science,formal,Understand,RU,novice,skill_building,autonomous
+P0270,Art History,humanistic,Create,EC,novice,conceptual_orientation,collaborative
+P0271,Psychology,natural,Create,EC,novice,competency_development,collaborative
+P0272,Computer Science,formal,Evaluate,EC,novice,conceptual_orientation,guided
+P0273,Art History,humanistic,Create,EC,informed,skill_building,collaborative
+P0274,Physics,formal,Remember,RU,informed,comprehensive_mastery,collaborative
+P0275,Ethics,humanistic,Understand,RU,novice,skill_building,guided
+P0276,Computer Science,formal,Remember,RU,novice,competency_development,collaborative
+P0277,Physics,formal,Analyze,AA,misinformed,comprehensive_mastery,guided
+P0278,Biology,natural,Evaluate,EC,informed,comprehensive_mastery,autonomous
+P0279,Physics,formal,Evaluate,EC,novice,skill_building,autonomous
+P0280,Psychology,natural,Evaluate,EC,informed,conceptual_orientation,guided
+P0281,Art History,humanistic,Apply,AA,novice,competency_development,autonomous
+P0282,Biology,natural,Understand,RU,novice,comprehensive_mastery,guided
+P0283,History,humanistic,Create,EC,novice,conceptual_orientation,guided
+P0284,Computer Science,formal,Remember,RU,misinformed,skill_building,guided
+P0285,Psychology,natural,Remember,RU,novice,skill_building,guided
+P0286,Mathematics,formal,Remember,RU,informed,conceptual_orientation,guided
+P0287,Mathematics,formal,Apply,AA,informed,comprehensive_mastery,guided
+P0288,Literature,humanistic,Remember,RU,novice,comprehensive_mastery,guided
+P0289,Computer Science,formal,Apply,AA,informed,competency_development,autonomous
+P0290,Psychology,natural,Apply,AA,misinformed,conceptual_orientation,autonomous
+P0291,Physics,formal,Analyze,AA,informed,conceptual_orientation,autonomous
+P0292,Sociology,applied,Remember,RU,informed,competency_development,collaborative
+P0293,Psychology,natural,Create,EC,novice,comprehensive_mastery,collaborative
+P0294,Art History,humanistic,Create,EC,informed,conceptual_orientation,collaborative
+P0295,Biology,natural,Create,EC,informed,competency_development,collaborative
+P0296,Computer Science,formal,Evaluate,EC,novice,comprehensive_mastery,autonomous
+P0297,Biology,natural,Understand,RU,novice,skill_building,guided
+P0298,Sociology,applied,Understand,RU,misinformed,skill_building,autonomous
+P0299,Mathematics,formal,Evaluate,EC,misinformed,comprehensive_mastery,guided
+P0300,Literature,humanistic,Remember,RU,informed,skill_building,autonomous
+P0301,Physics,formal,Evaluate,EC,misinformed,conceptual_orientation,guided
+P0302,Art History,humanistic,Remember,RU,informed,skill_building,guided
+P0303,Biology,natural,Apply,AA,informed,competency_development,autonomous
+P0304,Literature,humanistic,Analyze,AA,novice,skill_building,collaborative
+P0305,Physics,formal,Create,EC,informed,conceptual_orientation,autonomous
+P0306,Art History,humanistic,Apply,AA,informed,conceptual_orientation,autonomous
+P0307,Biology,natural,Analyze,AA,novice,conceptual_orientation,autonomous
+P0308,History,humanistic,Create,EC,misinformed,comprehensive_mastery,collaborative
+P0309,Sociology,applied,Apply,AA,misinformed,comprehensive_mastery,guided
+P0310,Computer Science,formal,Apply,AA,novice,competency_development,guided
+P0311,Psychology,natural,Remember,RU,misinformed,competency_development,guided
+P0312,Sociology,applied,Understand,RU,informed,competency_development,autonomous
+P0313,Physics,formal,Create,EC,informed,comprehensive_mastery,guided
+P0314,Mathematics,formal,Understand,RU,misinformed,competency_development,guided
+P0315,Psychology,natural,Apply,AA,misinformed,comprehensive_mastery,collaborative
+P0316,Ethics,humanistic,Apply,AA,novice,skill_building,guided
+P0317,Psychology,natural,Analyze,AA,informed,conceptual_orientation,autonomous
+P0318,Art History,humanistic,Apply,AA,novice,skill_building,guided
+P0319,Mathematics,formal,Understand,RU,informed,comprehensive_mastery,guided
+P0320,Biology,natural,Apply,AA,novice,competency_development,guided
+P0321,Physics,formal,Remember,RU,misinformed,competency_development,guided
+P0322,Art History,humanistic,Analyze,AA,informed,competency_development,collaborative
+P0323,Art History,humanistic,Understand,RU,novice,skill_building,collaborative
+P0324,Physics,formal,Remember,RU,informed,skill_building,autonomous
+P0325,History,humanistic,Understand,RU,misinformed,competency_development,autonomous
+P0326,Psychology,natural,Create,EC,informed,conceptual_orientation,collaborative
+P0327,Sociology,applied,Understand,RU,misinformed,comprehensive_mastery,autonomous
+P0328,Ethics,humanistic,Analyze,AA,informed,competency_development,autonomous
+P0329,Computer Science,formal,Evaluate,EC,informed,conceptual_orientation,collaborative
+P0330,Sociology,applied,Remember,RU,novice,comprehensive_mastery,autonomous
+P0331,Sociology,applied,Evaluate,EC,misinformed,conceptual_orientation,guided
+P0332,Physics,formal,Understand,RU,novice,conceptual_orientation,collaborative
+P0333,Sociology,applied,Create,EC,novice,comprehensive_mastery,guided
+P0334,Biology,natural,Evaluate,EC,novice,conceptual_orientation,collaborative
+P0335,Art History,humanistic,Understand,RU,novice,skill_building,autonomous
+P0336,Computer Science,formal,Evaluate,EC,misinformed,conceptual_orientation,guided
+P0337,Physics,formal,Remember,RU,informed,conceptual_orientation,guided
+P0338,History,humanistic,Analyze,AA,novice,skill_building,collaborative
+P0339,Physics,formal,Analyze,AA,informed,competency_development,collaborative
+P0340,Computer Science,formal,Analyze,AA,misinformed,competency_development,autonomous
+P0341,Biology,natural,Understand,RU,informed,conceptual_orientation,collaborative
+P0342,Physics,formal,Analyze,AA,misinformed,conceptual_orientation,autonomous
+P0343,Biology,natural,Remember,RU,misinformed,comprehensive_mastery,guided
+P0344,History,humanistic,Remember,RU,misinformed,comprehensive_mastery,collaborative
+P0345,Biology,natural,Apply,AA,misinformed,conceptual_orientation,guided
+P0346,Computer Science,formal,Create,EC,informed,skill_building,collaborative
+P0347,Art History,humanistic,Understand,RU,informed,comprehensive_mastery,guided
+P0348,Mathematics,formal,Create,EC,novice,comprehensive_mastery,guided
+P0349,Mathematics,formal,Create,EC,novice,skill_building,guided
+P0350,Computer Science,formal,Apply,AA,misinformed,conceptual_orientation,guided
+P0351,History,humanistic,Evaluate,EC,informed,comprehensive_mastery,collaborative
+P0352,Physics,formal,Evaluate,EC,misinformed,skill_building,autonomous
+P0353,Psychology,natural,Understand,RU,informed,skill_building,guided
+P0354,Mathematics,formal,Remember,RU,misinformed,competency_development,autonomous
+P0355,Ethics,humanistic,Understand,RU,novice,conceptual_orientation,guided
+P0356,Sociology,applied,Understand,RU,informed,conceptual_orientation,collaborative
+P0357,Ethics,humanistic,Understand,RU,informed,comprehensive_mastery,collaborative
+P0358,Mathematics,formal,Analyze,AA,novice,skill_building,guided
+P0359,Literature,humanistic,Analyze,AA,informed,comprehensive_mastery,autonomous
+P0360,Computer Science,formal,Analyze,AA,misinformed,conceptual_orientation,guided
+P0361,History,humanistic,Apply,AA,novice,conceptual_orientation,guided
+P0362,History,humanistic,Understand,RU,novice,competency_development,guided
+P0363,Computer Science,formal,Create,EC,novice,competency_development,collaborative
+P0364,Ethics,humanistic,Understand,RU,informed,conceptual_orientation,guided
+P0365,Art History,humanistic,Create,EC,novice,competency_development,guided
+P0366,Ethics,humanistic,Evaluate,EC,misinformed,competency_development,autonomous
+P0367,Literature,humanistic,Remember,RU,informed,comprehensive_mastery,collaborative
+P0368,Computer Science,formal,Apply,AA,novice,skill_building,autonomous
+P0369,History,humanistic,Create,EC,novice,skill_building,guided
+P0370,History,humanistic,Apply,AA,novice,skill_building,guided
+P0371,Physics,formal,Evaluate,EC,misinformed,comprehensive_mastery,collaborative
+P0372,Literature,humanistic,Analyze,AA,misinformed,comprehensive_mastery,autonomous
+P0373,Physics,formal,Create,EC,novice,conceptual_orientation,autonomous
+P0374,Literature,humanistic,Apply,AA,informed,conceptual_orientation,guided
+P0375,Mathematics,formal,Apply,AA,misinformed,comprehensive_mastery,guided
+P0376,Physics,formal,Analyze,AA,misinformed,skill_building,collaborative
+P0377,Psychology,natural,Analyze,AA,novice,comprehensive_mastery,autonomous
+P0378,Psychology,natural,Analyze,AA,misinformed,competency_development,autonomous
+P0379,Ethics,humanistic,Analyze,AA,informed,comprehensive_mastery,guided
+P0380,History,humanistic,Analyze,AA,informed,competency_development,autonomous
+P0381,Ethics,humanistic,Analyze,AA,informed,conceptual_orientation,collaborative
+P0382,Physics,formal,Understand,RU,novice,skill_building,collaborative
+P0383,Literature,humanistic,Evaluate,EC,novice,conceptual_orientation,guided
+P0384,History,humanistic,Evaluate,EC,misinformed,competency_development,autonomous
+P0385,Sociology,applied,Analyze,AA,novice,comprehensive_mastery,autonomous
+P0386,Physics,formal,Analyze,AA,informed,conceptual_orientation,guided
+P0387,Psychology,natural,Understand,RU,misinformed,competency_development,autonomous
+P0388,History,humanistic,Understand,RU,novice,skill_building,collaborative
+P0389,Art History,humanistic,Analyze,AA,informed,skill_building,autonomous
+P0390,Mathematics,formal,Remember,RU,novice,competency_development,autonomous
+P0391,Ethics,humanistic,Analyze,AA,novice,competency_development,guided
+P0392,Computer Science,formal,Remember,RU,informed,competency_development,guided
+P0393,Literature,humanistic,Analyze,AA,misinformed,conceptual_orientation,collaborative
+P0394,Psychology,natural,Analyze,AA,novice,conceptual_orientation,collaborative
+P0395,Sociology,applied,Understand,RU,informed,skill_building,autonomous
+P0396,Sociology,applied,Remember,RU,misinformed,skill_building,collaborative
+P0397,Mathematics,formal,Understand,RU,novice,comprehensive_mastery,collaborative
+P0398,Art History,humanistic,Create,EC,novice,comprehensive_mastery,autonomous
+P0399,Psychology,natural,Create,EC,novice,comprehensive_mastery,autonomous
+P0400,Ethics,humanistic,Remember,RU,informed,skill_building,guided
+P0401,Ethics,humanistic,Apply,AA,misinformed,conceptual_orientation,guided
+P0402,Computer Science,formal,Apply,AA,novice,skill_building,guided
+P0403,Physics,formal,Remember,RU,novice,conceptual_orientation,autonomous
+P0404,Sociology,applied,Create,EC,informed,comprehensive_mastery,autonomous
+P0405,Biology,natural,Understand,RU,novice,competency_development,guided
+P0406,Mathematics,formal,Analyze,AA,informed,competency_development,guided
+P0407,Art History,humanistic,Evaluate,EC,informed,comprehensive_mastery,autonomous
+P0408,Sociology,applied,Create,EC,misinformed,comprehensive_mastery,autonomous
+P0409,Literature,humanistic,Understand,RU,misinformed,comprehensive_mastery,collaborative
+P0410,Computer Science,formal,Apply,AA,informed,comprehensive_mastery,guided
+P0411,Biology,natural,Create,EC,misinformed,skill_building,autonomous
+P0412,Sociology,applied,Understand,RU,novice,skill_building,collaborative
+P0413,History,humanistic,Apply,AA,informed,competency_development,autonomous
+P0414,Art History,humanistic,Understand,RU,novice,comprehensive_mastery,autonomous
+P0415,Sociology,applied,Evaluate,EC,misinformed,comprehensive_mastery,guided
+P0416,Psychology,natural,Create,EC,informed,comprehensive_mastery,collaborative
+P0417,Psychology,natural,Evaluate,EC,novice,skill_building,autonomous
+P0418,Art History,humanistic,Evaluate,EC,novice,competency_development,guided
+P0419,Biology,natural,Create,EC,misinformed,competency_development,collaborative
+P0420,Literature,humanistic,Apply,AA,misinformed,competency_development,guided
+P0421,History,humanistic,Create,EC,novice,comprehensive_mastery,guided
+P0422,Art History,humanistic,Remember,RU,informed,competency_development,autonomous
+P0423,Computer Science,formal,Remember,RU,misinformed,comprehensive_mastery,guided
+P0424,Ethics,humanistic,Evaluate,EC,misinformed,conceptual_orientation,collaborative
+P0425,Sociology,applied,Understand,RU,informed,comprehensive_mastery,collaborative
+P0426,Sociology,applied,Create,EC,informed,conceptual_orientation,autonomous
+P0427,Art History,humanistic,Create,EC,novice,comprehensive_mastery,guided
+P0428,Sociology,applied,Understand,RU,novice,comprehensive_mastery,collaborative
+P0429,Mathematics,formal,Remember,RU,novice,conceptual_orientation,collaborative
+P0430,Ethics,humanistic,Apply,AA,informed,competency_development,autonomous
+P0431,History,humanistic,Evaluate,EC,novice,comprehensive_mastery,autonomous
+P0432,Sociology,applied,Understand,RU,misinformed,conceptual_orientation,autonomous
+P0433,Mathematics,formal,Understand,RU,novice,conceptual_orientation,collaborative
+P0434,Ethics,humanistic,Analyze,AA,informed,comprehensive_mastery,collaborative
+P0435,History,humanistic,Apply,AA,misinformed,skill_building,guided
+P0436,Sociology,applied,Remember,RU,misinformed,comprehensive_mastery,autonomous
+P0437,Literature,humanistic,Understand,RU,informed,conceptual_orientation,guided
+P0438,Art History,humanistic,Understand,RU,informed,conceptual_orientation,collaborative
+P0439,Physics,formal,Remember,RU,informed,skill_building,guided
+P0440,Mathematics,formal,Evaluate,EC,novice,skill_building,guided
+P0441,Literature,humanistic,Create,EC,informed,conceptual_orientation,autonomous
+P0442,Ethics,humanistic,Apply,AA,novice,competency_development,guided
+P0443,Literature,humanistic,Apply,AA,misinformed,skill_building,autonomous
+P0444,Art History,humanistic,Create,EC,novice,competency_development,collaborative
+P0445,Psychology,natural,Analyze,AA,novice,comprehensive_mastery,collaborative
+P0446,Mathematics,formal,Analyze,AA,informed,comprehensive_mastery,collaborative
+P0447,Computer Science,formal,Remember,RU,informed,comprehensive_mastery,autonomous
+P0448,Mathematics,formal,Analyze,AA,informed,competency_development,autonomous
+P0449,History,humanistic,Analyze,AA,informed,competency_development,guided
+P0450,Sociology,applied,Remember,RU,informed,competency_development,guided
+P0451,Psychology,natural,Create,EC,informed,comprehensive_mastery,guided
+P0452,Mathematics,formal,Remember,RU,novice,skill_building,guided
+P0453,Psychology,natural,Understand,RU,informed,comprehensive_mastery,collaborative
+P0454,History,humanistic,Understand,RU,misinformed,competency_development,collaborative
+P0455,History,humanistic,Evaluate,EC,informed,skill_building,autonomous
+P0456,Computer Science,formal,Create,EC,informed,competency_development,guided
+P0457,Computer Science,formal,Remember,RU,informed,conceptual_orientation,collaborative
+P0458,Mathematics,formal,Evaluate,EC,novice,competency_development,autonomous
+P0459,Computer Science,formal,Evaluate,EC,novice,skill_building,guided
+P0460,Mathematics,formal,Remember,RU,novice,competency_development,guided
+P0461,Ethics,humanistic,Create,EC,novice,comprehensive_mastery,collaborative
+P0462,Biology,natural,Understand,RU,novice,comprehensive_mastery,collaborative
+P0463,Sociology,applied,Apply,AA,novice,conceptual_orientation,collaborative
+P0464,History,humanistic,Remember,RU,misinformed,competency_development,collaborative
+P0465,History,humanistic,Create,EC,novice,skill_building,collaborative
+P0466,Mathematics,formal,Remember,RU,misinformed,comprehensive_mastery,collaborative
+P0467,Art History,humanistic,Remember,RU,misinformed,conceptual_orientation,autonomous
+P0468,Literature,humanistic,Understand,RU,misinformed,skill_building,guided
+P0469,Computer Science,formal,Analyze,AA,novice,competency_development,autonomous
+P0470,Art History,humanistic,Evaluate,EC,informed,comprehensive_mastery,collaborative
+P0471,Ethics,humanistic,Analyze,AA,informed,conceptual_orientation,guided
+P0472,Literature,humanistic,Evaluate,EC,misinformed,conceptual_orientation,collaborative
+P0473,Art History,humanistic,Create,EC,novice,conceptual_orientation,autonomous
+P0474,Mathematics,formal,Understand,RU,informed,skill_building,collaborative
+P0475,History,humanistic,Understand,RU,misinformed,competency_development,guided
+P0476,Physics,formal,Create,EC,novice,skill_building,guided
+P0477,Art History,humanistic,Remember,RU,misinformed,comprehensive_mastery,collaborative
+P0478,Ethics,humanistic,Apply,AA,informed,comprehensive_mastery,guided
+P0479,Sociology,applied,Evaluate,EC,informed,conceptual_orientation,collaborative
+P0480,Psychology,natural,Create,EC,misinformed,conceptual_orientation,guided
+P0481,Ethics,humanistic,Analyze,AA,misinformed,skill_building,collaborative
+P0482,History,humanistic,Evaluate,EC,misinformed,competency_development,guided
+P0483,Physics,formal,Create,EC,informed,competency_development,autonomous
+P0484,History,humanistic,Remember,RU,novice,skill_building,guided
+P0485,History,humanistic,Evaluate,EC,novice,conceptual_orientation,autonomous
+P0486,Literature,humanistic,Analyze,AA,informed,competency_development,autonomous
+P0487,Ethics,humanistic,Apply,AA,novice,skill_building,collaborative
+P0488,Mathematics,formal,Understand,RU,informed,competency_development,autonomous
+P0489,Biology,natural,Evaluate,EC,informed,competency_development,autonomous
+P0490,Art History,humanistic,Analyze,AA,misinformed,conceptual_orientation,collaborative
+P0491,Physics,formal,Evaluate,EC,novice,competency_development,autonomous
+P0492,Psychology,natural,Analyze,AA,informed,competency_development,collaborative
+P0493,Physics,formal,Apply,AA,misinformed,competency_development,guided
+P0494,Biology,natural,Remember,RU,informed,comprehensive_mastery,guided
+P0495,Biology,natural,Apply,AA,informed,skill_building,autonomous
+P0496,Literature,humanistic,Apply,AA,novice,competency_development,autonomous
+P0497,History,humanistic,Create,EC,misinformed,skill_building,guided
+P0498,Computer Science,formal,Analyze,AA,informed,conceptual_orientation,collaborative
+P0499,Ethics,humanistic,Evaluate,EC,novice,competency_development,autonomous
+P0500,Mathematics,formal,Evaluate,EC,informed,skill_building,collaborative
+P0501,Psychology,natural,Understand,RU,misinformed,conceptual_orientation,guided
+P0502,Literature,humanistic,Create,EC,novice,conceptual_orientation,autonomous
+P0503,Psychology,natural,Create,EC,informed,competency_development,autonomous
+P0504,Literature,humanistic,Create,EC,misinformed,comprehensive_mastery,guided
+P0505,Ethics,humanistic,Apply,AA,informed,skill_building,guided
+P0506,Art History,humanistic,Understand,RU,novice,conceptual_orientation,autonomous
+P0507,Ethics,humanistic,Remember,RU,novice,conceptual_orientation,collaborative
+P0508,History,humanistic,Analyze,AA,novice,comprehensive_mastery,guided
+P0509,Art History,humanistic,Evaluate,EC,informed,skill_building,guided
+P0510,Mathematics,formal,Analyze,AA,informed,conceptual_orientation,autonomous
+P0511,Ethics,humanistic,Evaluate,EC,misinformed,skill_building,autonomous
+P0512,Literature,humanistic,Analyze,AA,misinformed,competency_development,guided
+P0513,Sociology,applied,Analyze,AA,informed,conceptual_orientation,guided
+P0514,History,humanistic,Create,EC,misinformed,skill_building,autonomous
+P0515,Physics,formal,Understand,RU,informed,competency_development,autonomous
+P0516,Ethics,humanistic,Evaluate,EC,novice,skill_building,collaborative
+P0517,Physics,formal,Analyze,AA,novice,conceptual_orientation,collaborative
+P0518,Biology,natural,Understand,RU,misinformed,comprehensive_mastery,collaborative
+P0519,Physics,formal,Create,EC,informed,skill_building,guided
+P0520,Computer Science,formal,Understand,RU,novice,competency_development,guided
+P0521,Biology,natural,Apply,AA,novice,conceptual_orientation,autonomous
+P0522,Computer Science,formal,Remember,RU,misinformed,competency_development,autonomous
+P0523,Art History,humanistic,Apply,AA,novice,comprehensive_mastery,autonomous
+P0524,Psychology,natural,Understand,RU,misinformed,skill_building,collaborative
+P0525,Psychology,natural,Understand,RU,misinformed,skill_building,guided
+P0526,Ethics,humanistic,Create,EC,novice,comprehensive_mastery,autonomous
+P0527,Ethics,humanistic,Understand,RU,informed,skill_building,autonomous
+P0528,History,humanistic,Analyze,AA,misinformed,skill_building,collaborative
+P0529,Sociology,applied,Evaluate,EC,misinformed,comprehensive_mastery,collaborative
+P0530,Mathematics,formal,Apply,AA,novice,competency_development,collaborative
+P0531,Physics,formal,Analyze,AA,misinformed,comprehensive_mastery,autonomous
+P0532,Literature,humanistic,Remember,RU,novice,skill_building,autonomous
+P0533,History,humanistic,Analyze,AA,informed,comprehensive_mastery,guided
+P0534,Mathematics,formal,Evaluate,EC,informed,competency_development,guided
+P0535,Mathematics,formal,Understand,RU,misinformed,conceptual_orientation,guided
+P0536,History,humanistic,Evaluate,EC,misinformed,skill_building,guided
+P0537,Biology,natural,Remember,RU,informed,skill_building,collaborative
+P0538,History,humanistic,Understand,RU,informed,comprehensive_mastery,autonomous
+P0539,Biology,natural,Evaluate,EC,novice,conceptual_orientation,autonomous
+P0540,Physics,formal,Analyze,AA,informed,comprehensive_mastery,collaborative
+P0541,Sociology,applied,Understand,RU,informed,conceptual_orientation,guided
+P0542,Art History,humanistic,Analyze,AA,informed,skill_building,collaborative
+P0543,Sociology,applied,Understand,RU,informed,skill_building,collaborative
+P0544,Physics,formal,Apply,AA,novice,conceptual_orientation,autonomous
+P0545,Ethics,humanistic,Analyze,AA,misinformed,competency_development,guided
+P0546,Mathematics,formal,Understand,RU,misinformed,skill_building,collaborative
+P0547,Biology,natural,Analyze,AA,novice,skill_building,guided
+P0548,Sociology,applied,Analyze,AA,novice,conceptual_orientation,guided
+P0549,Ethics,humanistic,Create,EC,misinformed,conceptual_orientation,autonomous
+P0550,Ethics,humanistic,Create,EC,misinformed,skill_building,autonomous
+P0551,History,humanistic,Analyze,AA,misinformed,competency_development,autonomous
+P0552,Sociology,applied,Remember,RU,misinformed,conceptual_orientation,autonomous
+P0553,Ethics,humanistic,Evaluate,EC,misinformed,comprehensive_mastery,autonomous
+P0554,Biology,natural,Remember,RU,informed,conceptual_orientation,guided
+P0555,Physics,formal,Create,EC,misinformed,comprehensive_mastery,guided
+P0556,Biology,natural,Create,EC,informed,competency_development,autonomous
+P0557,Art History,humanistic,Apply,AA,informed,conceptual_orientation,collaborative
+P0558,Mathematics,formal,Apply,AA,misinformed,competency_development,collaborative
+P0559,Computer Science,formal,Remember,RU,novice,competency_development,autonomous
+P0560,Sociology,applied,Analyze,AA,informed,comprehensive_mastery,autonomous
+P0561,Sociology,applied,Apply,AA,informed,comprehensive_mastery,autonomous
+P0562,Psychology,natural,Apply,AA,misinformed,conceptual_orientation,guided
+P0563,Ethics,humanistic,Apply,AA,misinformed,skill_building,guided
+P0564,Ethics,humanistic,Apply,AA,informed,comprehensive_mastery,autonomous
+P0565,Art History,humanistic,Understand,RU,novice,comprehensive_mastery,guided
+P0566,Physics,formal,Evaluate,EC,misinformed,comprehensive_mastery,autonomous
+P0567,Ethics,humanistic,Apply,AA,informed,competency_development,collaborative
+P0568,Sociology,applied,Create,EC,novice,skill_building,collaborative
+P0569,Art History,humanistic,Analyze,AA,informed,comprehensive_mastery,autonomous
+P0570,Physics,formal,Remember,RU,novice,comprehensive_mastery,guided
+P0571,Sociology,applied,Apply,AA,informed,comprehensive_mastery,guided
+P0572,Physics,formal,Remember,RU,novice,skill_building,guided
+P0573,History,humanistic,Remember,RU,misinformed,skill_building,collaborative
+P0574,Literature,humanistic,Evaluate,EC,informed,conceptual_orientation,collaborative
+P0575,Psychology,natural,Create,EC,informed,skill_building,collaborative
+P0576,Computer Science,formal,Create,EC,novice,conceptual_orientation,autonomous
+P0577,Psychology,natural,Evaluate,EC,novice,comprehensive_mastery,autonomous
+P0578,Literature,humanistic,Analyze,AA,novice,competency_development,collaborative
+P0579,Physics,formal,Evaluate,EC,misinformed,competency_development,collaborative
+P0580,Mathematics,formal,Analyze,AA,novice,conceptual_orientation,guided
+P0581,Physics,formal,Evaluate,EC,informed,comprehensive_mastery,guided
+P0582,Sociology,applied,Analyze,AA,misinformed,conceptual_orientation,collaborative
+P0583,Ethics,humanistic,Analyze,AA,novice,skill_building,collaborative
+P0584,Biology,natural,Apply,AA,novice,skill_building,autonomous
+P0585,Art History,humanistic,Apply,AA,informed,comprehensive_mastery,collaborative
+P0586,Ethics,humanistic,Evaluate,EC,informed,conceptual_orientation,autonomous
+P0587,Computer Science,formal,Analyze,AA,informed,skill_building,autonomous
+P0588,Literature,humanistic,Remember,RU,misinformed,skill_building,collaborative
+P0589,Art History,humanistic,Remember,RU,informed,comprehensive_mastery,guided
+P0590,Psychology,natural,Create,EC,misinformed,comprehensive_mastery,autonomous
+P0591,History,humanistic,Analyze,AA,novice,comprehensive_mastery,autonomous
+P0592,Sociology,applied,Remember,RU,novice,conceptual_orientation,guided
+P0593,Physics,formal,Understand,RU,misinformed,conceptual_orientation,collaborative
+P0594,Literature,humanistic,Remember,RU,informed,skill_building,guided
+P0595,Literature,humanistic,Apply,AA,misinformed,skill_building,guided
+P0596,History,humanistic,Understand,RU,misinformed,skill_building,autonomous
+P0597,Art History,humanistic,Apply,AA,misinformed,competency_development,collaborative
+P0598,Physics,formal,Apply,AA,novice,skill_building,autonomous
+P0599,Mathematics,formal,Apply,AA,novice,skill_building,guided
+P0600,Mathematics,formal,Evaluate,EC,informed,comprehensive_mastery,guided
+P0601,Literature,humanistic,Create,EC,misinformed,competency_development,autonomous
+P0602,Ethics,humanistic,Create,EC,misinformed,comprehensive_mastery,collaborative
+P0603,Psychology,natural,Remember,RU,misinformed,skill_building,guided
+P0604,Physics,formal,Evaluate,EC,informed,conceptual_orientation,guided
+P0605,Computer Science,formal,Remember,RU,misinformed,skill_building,autonomous
+P0606,Ethics,humanistic,Remember,RU,misinformed,comprehensive_mastery,guided
+P0607,Literature,humanistic,Create,EC,misinformed,conceptual_orientation,collaborative
+P0608,Mathematics,formal,Understand,RU,novice,comprehensive_mastery,autonomous
+P0609,Ethics,humanistic,Evaluate,EC,novice,skill_building,guided
+P0610,Sociology,applied,Create,EC,informed,comprehensive_mastery,collaborative
+P0611,Sociology,applied,Apply,AA,misinformed,skill_building,autonomous
+P0612,Ethics,humanistic,Remember,RU,novice,conceptual_orientation,autonomous
+P0613,Mathematics,formal,Evaluate,EC,novice,skill_building,collaborative
+P0614,Computer Science,formal,Analyze,AA,novice,skill_building,collaborative
+P0615,Ethics,humanistic,Create,EC,informed,competency_development,autonomous
+P0616,Sociology,applied,Apply,AA,novice,competency_development,autonomous
+P0617,Biology,natural,Create,EC,informed,skill_building,autonomous
+P0618,Computer Science,formal,Analyze,AA,novice,comprehensive_mastery,guided
+P0619,Sociology,applied,Create,EC,misinformed,competency_development,autonomous
+P0620,Mathematics,formal,Apply,AA,informed,competency_development,autonomous
+P0621,Mathematics,formal,Remember,RU,misinformed,competency_development,collaborative
+P0622,Physics,formal,Evaluate,EC,informed,skill_building,guided
+P0623,Computer Science,formal,Apply,AA,misinformed,comprehensive_mastery,guided
+P0624,Computer Science,formal,Analyze,AA,informed,skill_building,collaborative
+P0625,Mathematics,formal,Evaluate,EC,informed,competency_development,collaborative
+P0626,Literature,humanistic,Apply,AA,informed,conceptual_orientation,autonomous
+P0627,Computer Science,formal,Understand,RU,misinformed,comprehensive_mastery,autonomous
+P0628,Sociology,applied,Understand,RU,informed,skill_building,guided
+P0629,Physics,formal,Remember,RU,misinformed,conceptual_orientation,collaborative
+P0630,Ethics,humanistic,Apply,AA,novice,conceptual_orientation,guided
+P0631,Literature,humanistic,Evaluate,EC,novice,competency_development,collaborative
+P0632,Mathematics,formal,Create,EC,informed,comprehensive_mastery,collaborative
+P0633,Mathematics,formal,Evaluate,EC,misinformed,skill_building,collaborative
+P0634,Sociology,applied,Remember,RU,informed,comprehensive_mastery,autonomous
+P0635,Literature,humanistic,Evaluate,EC,misinformed,comprehensive_mastery,autonomous
+P0636,Sociology,applied,Create,EC,informed,conceptual_orientation,collaborative
+P0637,Literature,humanistic,Analyze,AA,misinformed,skill_building,guided
+P0638,Sociology,applied,Understand,RU,novice,conceptual_orientation,guided
+P0639,Computer Science,formal,Create,EC,misinformed,conceptual_orientation,autonomous
+P0640,Computer Science,formal,Understand,RU,novice,comprehensive_mastery,autonomous
+P0641,Ethics,humanistic,Evaluate,EC,misinformed,skill_building,guided
+P0642,Art History,humanistic,Evaluate,EC,misinformed,conceptual_orientation,collaborative
+P0643,Biology,natural,Remember,RU,misinformed,comprehensive_mastery,autonomous
+P0644,Literature,humanistic,Remember,RU,novice,comprehensive_mastery,autonomous
+P0645,Physics,formal,Evaluate,EC,misinformed,comprehensive_mastery,guided
+P0646,Sociology,applied,Apply,AA,novice,conceptual_orientation,guided
+P0647,History,humanistic,Understand,RU,misinformed,conceptual_orientation,autonomous
+P0648,Ethics,humanistic,Create,EC,novice,skill_building,guided
+P0649,Literature,humanistic,Apply,AA,misinformed,competency_development,autonomous
+P0650,Mathematics,formal,Apply,AA,misinformed,skill_building,autonomous
+P0651,Biology,natural,Understand,RU,informed,comprehensive_mastery,guided
+P0652,Art History,humanistic,Evaluate,EC,misinformed,conceptual_orientation,guided
+P0653,History,humanistic,Create,EC,misinformed,conceptual_orientation,autonomous
+P0654,Literature,humanistic,Understand,RU,misinformed,skill_building,autonomous
+P0655,Computer Science,formal,Apply,AA,misinformed,competency_development,autonomous
+P0656,Sociology,applied,Apply,AA,novice,skill_building,guided
+P0657,Sociology,applied,Evaluate,EC,informed,competency_development,guided
+P0658,Sociology,applied,Analyze,AA,misinformed,comprehensive_mastery,guided
+P0659,Ethics,humanistic,Evaluate,EC,misinformed,comprehensive_mastery,guided
+P0660,Mathematics,formal,Remember,RU,informed,competency_development,collaborative
+P0661,Art History,humanistic,Analyze,AA,informed,conceptual_orientation,collaborative
+P0662,Biology,natural,Remember,RU,informed,conceptual_orientation,collaborative
+P0663,Ethics,humanistic,Understand,RU,informed,skill_building,guided
+P0664,Psychology,natural,Apply,AA,novice,comprehensive_mastery,collaborative
+P0665,Sociology,applied,Remember,RU,misinformed,conceptual_orientation,collaborative
+P0666,Literature,humanistic,Understand,RU,novice,competency_development,guided
+P0667,Mathematics,formal,Create,EC,informed,skill_building,collaborative
+P0668,Biology,natural,Analyze,AA,misinformed,skill_building,collaborative
+P0669,Art History,humanistic,Understand,RU,misinformed,skill_building,collaborative
+P0670,History,humanistic,Create,EC,informed,competency_development,collaborative
+P0671,Biology,natural,Understand,RU,informed,skill_building,collaborative
+P0672,Biology,natural,Create,EC,novice,competency_development,guided
+P0673,Mathematics,formal,Remember,RU,informed,comprehensive_mastery,guided
+P0674,Ethics,humanistic,Create,EC,misinformed,competency_development,collaborative
+P0675,Mathematics,formal,Apply,AA,misinformed,competency_development,guided
+P0676,History,humanistic,Apply,AA,novice,competency_development,guided
+P0677,Computer Science,formal,Evaluate,EC,misinformed,skill_building,guided
+P0678,Ethics,humanistic,Create,EC,informed,conceptual_orientation,autonomous
+P0679,Sociology,applied,Evaluate,EC,novice,competency_development,autonomous
+P0680,Physics,formal,Apply,AA,informed,skill_building,autonomous
+P0681,Psychology,natural,Remember,RU,misinformed,comprehensive_mastery,collaborative
+P0682,Physics,formal,Remember,RU,misinformed,skill_building,autonomous
+P0683,Ethics,humanistic,Apply,AA,novice,conceptual_orientation,autonomous
+P0684,Ethics,humanistic,Create,EC,misinformed,skill_building,guided
+P0685,Computer Science,formal,Create,EC,informed,skill_building,guided
+P0686,Sociology,applied,Apply,AA,misinformed,competency_development,collaborative
+P0687,Ethics,humanistic,Analyze,AA,misinformed,comprehensive_mastery,autonomous
+P0688,History,humanistic,Apply,AA,informed,skill_building,collaborative
+P0689,Computer Science,formal,Analyze,AA,misinformed,competency_development,guided
+P0690,Sociology,applied,Analyze,AA,misinformed,conceptual_orientation,autonomous
+P0691,Sociology,applied,Evaluate,EC,misinformed,conceptual_orientation,autonomous
+P0692,Literature,humanistic,Analyze,AA,novice,conceptual_orientation,guided
+P0693,Ethics,humanistic,Evaluate,EC,novice,comprehensive_mastery,collaborative
+P0694,Biology,natural,Remember,RU,novice,comprehensive_mastery,autonomous
+P0695,Ethics,humanistic,Evaluate,EC,novice,conceptual_orientation,guided
+P0696,Psychology,natural,Understand,RU,informed,competency_development,autonomous
+P0697,Sociology,applied,Create,EC,novice,skill_building,guided
+P0698,Psychology,natural,Remember,RU,informed,conceptual_orientation,collaborative
+P0699,Biology,natural,Apply,AA,novice,comprehensive_mastery,guided
+P0700,History,humanistic,Evaluate,EC,novice,conceptual_orientation,collaborative
+P0701,History,humanistic,Create,EC,misinformed,comprehensive_mastery,autonomous
+P0702,Art History,humanistic,Understand,RU,novice,conceptual_orientation,guided
+P0703,Ethics,humanistic,Apply,AA,novice,competency_development,autonomous
+P0704,Literature,humanistic,Create,EC,informed,conceptual_orientation,collaborative
+P0705,Art History,humanistic,Remember,RU,misinformed,conceptual_orientation,collaborative
+P0706,Sociology,applied,Evaluate,EC,novice,skill_building,guided
+P0707,Mathematics,formal,Understand,RU,novice,conceptual_orientation,guided
+P0708,Computer Science,formal,Apply,AA,novice,conceptual_orientation,autonomous
+P0709,Literature,humanistic,Evaluate,EC,misinformed,conceptual_orientation,autonomous
+P0710,Psychology,natural,Apply,AA,novice,conceptual_orientation,autonomous
+P0711,Art History,humanistic,Remember,RU,novice,comprehensive_mastery,autonomous
+P0712,Biology,natural,Evaluate,EC,misinformed,skill_building,guided
+P0713,Computer Science,formal,Analyze,AA,novice,comprehensive_mastery,collaborative
+P0714,Literature,humanistic,Understand,RU,novice,skill_building,guided
+P0715,Psychology,natural,Apply,AA,misinformed,competency_development,autonomous
+P0716,Art History,humanistic,Understand,RU,misinformed,competency_development,autonomous
+P0717,History,humanistic,Understand,RU,novice,conceptual_orientation,collaborative
+P0718,Physics,formal,Analyze,AA,novice,comprehensive_mastery,guided
+P0719,Sociology,applied,Evaluate,EC,informed,comprehensive_mastery,autonomous
+P0720,History,humanistic,Create,EC,novice,conceptual_orientation,collaborative
+P0721,Art History,humanistic,Understand,RU,novice,competency_development,collaborative
+P0722,Literature,humanistic,Create,EC,novice,skill_building,autonomous
+P0723,Literature,humanistic,Apply,AA,informed,skill_building,collaborative
+P0724,Sociology,applied,Evaluate,EC,informed,skill_building,collaborative
+P0725,Computer Science,formal,Understand,RU,novice,conceptual_orientation,guided
+P0726,Psychology,natural,Understand,RU,novice,comprehensive_mastery,guided
+P0727,History,humanistic,Remember,RU,novice,competency_development,collaborative
+P0728,Literature,humanistic,Create,EC,novice,competency_development,autonomous
+P0729,Literature,humanistic,Create,EC,informed,comprehensive_mastery,guided
+P0730,History,humanistic,Analyze,AA,novice,conceptual_orientation,guided
+P0731,Biology,natural,Analyze,AA,misinformed,competency_development,autonomous
+P0732,History,humanistic,Evaluate,EC,informed,skill_building,guided
+P0733,Mathematics,formal,Remember,RU,novice,comprehensive_mastery,guided
+P0734,Sociology,applied,Analyze,AA,informed,competency_development,autonomous
+P0735,Computer Science,formal,Evaluate,EC,informed,competency_development,guided
+P0736,Physics,formal,Understand,RU,novice,competency_development,guided
+P0737,Biology,natural,Create,EC,novice,conceptual_orientation,guided
+P0738,Biology,natural,Understand,RU,misinformed,conceptual_orientation,autonomous
+P0739,Biology,natural,Analyze,AA,misinformed,comprehensive_mastery,collaborative
+P0740,Mathematics,formal,Remember,RU,informed,conceptual_orientation,autonomous
+P0741,Computer Science,formal,Analyze,AA,informed,competency_development,autonomous
+P0742,Art History,humanistic,Create,EC,novice,competency_development,autonomous
+P0743,Ethics,humanistic,Apply,AA,informed,conceptual_orientation,guided
+P0744,Mathematics,formal,Create,EC,misinformed,conceptual_orientation,autonomous
+P0745,Mathematics,formal,Remember,RU,misinformed,competency_development,guided
+P0746,Art History,humanistic,Analyze,AA,misinformed,skill_building,autonomous
+P0747,Mathematics,formal,Analyze,AA,misinformed,conceptual_orientation,autonomous
+P0748,Art History,humanistic,Evaluate,EC,informed,conceptual_orientation,guided
+P0749,Literature,humanistic,Remember,RU,informed,conceptual_orientation,guided
+P0750,Mathematics,formal,Analyze,AA,novice,skill_building,collaborative
+P0751,Mathematics,formal,Evaluate,EC,misinformed,competency_development,collaborative
+P0752,Art History,humanistic,Apply,AA,informed,comprehensive_mastery,autonomous
+P0753,Physics,formal,Apply,AA,novice,competency_development,guided
+P0754,Mathematics,formal,Apply,AA,informed,skill_building,guided
+P0755,Biology,natural,Analyze,AA,misinformed,competency_development,collaborative
+P0756,History,humanistic,Apply,AA,novice,conceptual_orientation,autonomous
+P0757,Psychology,natural,Analyze,AA,misinformed,conceptual_orientation,autonomous
+P0758,Physics,formal,Apply,AA,misinformed,skill_building,guided
+P0759,Art History,humanistic,Remember,RU,misinformed,conceptual_orientation,guided
+P0760,Computer Science,formal,Understand,RU,misinformed,comprehensive_mastery,guided
+P0761,Computer Science,formal,Evaluate,EC,informed,comprehensive_mastery,guided
+P0762,Ethics,humanistic,Understand,RU,informed,conceptual_orientation,collaborative
+P0763,History,humanistic,Evaluate,EC,novice,comprehensive_mastery,guided
+P0764,Computer Science,formal,Apply,AA,novice,comprehensive_mastery,autonomous
+P0765,Literature,humanistic,Evaluate,EC,novice,conceptual_orientation,autonomous
+P0766,Psychology,natural,Understand,RU,novice,skill_building,autonomous
+P0767,Psychology,natural,Analyze,AA,misinformed,comprehensive_mastery,autonomous
+P0768,History,humanistic,Create,EC,informed,skill_building,collaborative
+P0769,Psychology,natural,Create,EC,misinformed,skill_building,autonomous
+P0770,Biology,natural,Understand,RU,misinformed,comprehensive_mastery,autonomous
+P0771,Mathematics,formal,Understand,RU,misinformed,conceptual_orientation,autonomous
+P0772,Mathematics,formal,Understand,RU,novice,competency_development,guided
+P0773,History,humanistic,Apply,AA,misinformed,conceptual_orientation,autonomous
+P0774,Sociology,applied,Create,EC,informed,skill_building,collaborative
+P0775,Ethics,humanistic,Understand,RU,novice,comprehensive_mastery,collaborative
+P0776,Psychology,natural,Evaluate,EC,informed,conceptual_orientation,autonomous
+P0777,History,humanistic,Evaluate,EC,misinformed,skill_building,collaborative
+P0778,History,humanistic,Apply,AA,misinformed,comprehensive_mastery,autonomous
+P0779,Sociology,applied,Remember,RU,informed,comprehensive_mastery,collaborative
+P0780,Sociology,applied,Create,EC,misinformed,comprehensive_mastery,collaborative
+P0781,Literature,humanistic,Remember,RU,novice,conceptual_orientation,autonomous
+P0782,Psychology,natural,Analyze,AA,misinformed,competency_development,collaborative
+P0783,Psychology,natural,Remember,RU,novice,skill_building,autonomous
+P0784,Psychology,natural,Apply,AA,informed,conceptual_orientation,guided
+P0785,Physics,formal,Analyze,AA,novice,comprehensive_mastery,autonomous
+P0786,Sociology,applied,Understand,RU,novice,conceptual_orientation,autonomous
+P0787,Computer Science,formal,Analyze,AA,misinformed,conceptual_orientation,autonomous
+P0788,Ethics,humanistic,Create,EC,informed,skill_building,collaborative
+P0789,Psychology,natural,Evaluate,EC,novice,competency_development,collaborative
+P0790,Psychology,natural,Understand,RU,informed,conceptual_orientation,guided
+P0791,Computer Science,formal,Apply,AA,informed,competency_development,guided
+P0792,Physics,formal,Understand,RU,novice,comprehensive_mastery,autonomous
+P0793,Art History,humanistic,Remember,RU,misinformed,competency_development,collaborative
+P0794,Ethics,humanistic,Apply,AA,misinformed,competency_development,guided
+P0795,History,humanistic,Analyze,AA,informed,conceptual_orientation,collaborative
+P0796,Mathematics,formal,Understand,RU,novice,comprehensive_mastery,guided
+P0797,History,humanistic,Analyze,AA,misinformed,comprehensive_mastery,collaborative
+P0798,Mathematics,formal,Apply,AA,misinformed,comprehensive_mastery,collaborative
+P0799,Literature,humanistic,Understand,RU,misinformed,competency_development,autonomous
+P0800,Mathematics,formal,Apply,AA,novice,comprehensive_mastery,collaborative
+P0801,Sociology,applied,Create,EC,informed,skill_building,guided
+P0802,Biology,natural,Create,EC,misinformed,conceptual_orientation,autonomous
+P0803,Biology,natural,Apply,AA,misinformed,comprehensive_mastery,collaborative
+P0804,Literature,humanistic,Apply,AA,informed,competency_development,guided
+P0805,History,humanistic,Apply,AA,informed,competency_development,collaborative
+P0806,Biology,natural,Understand,RU,novice,skill_building,autonomous
+P0807,Sociology,applied,Analyze,AA,novice,conceptual_orientation,collaborative
+P0808,Computer Science,formal,Remember,RU,misinformed,competency_development,guided
+P0809,Biology,natural,Create,EC,informed,conceptual_orientation,autonomous
+P0810,Art History,humanistic,Remember,RU,misinformed,comprehensive_mastery,guided
+P0811,History,humanistic,Remember,RU,novice,conceptual_orientation,collaborative
+P0812,Ethics,humanistic,Apply,AA,misinformed,conceptual_orientation,collaborative
+P0813,Biology,natural,Remember,RU,novice,skill_building,collaborative
+P0814,Computer Science,formal,Evaluate,EC,misinformed,comprehensive_mastery,guided
+P0815,Computer Science,formal,Analyze,AA,novice,competency_development,guided
+P0816,Sociology,applied,Understand,RU,novice,competency_development,guided
+P0817,Biology,natural,Analyze,AA,informed,skill_building,guided
+P0818,Literature,humanistic,Remember,RU,misinformed,conceptual_orientation,collaborative
+P0819,Art History,humanistic,Analyze,AA,informed,skill_building,guided
+P0820,Mathematics,formal,Create,EC,novice,competency_development,autonomous
+P0821,History,humanistic,Understand,RU,novice,competency_development,autonomous
+P0822,Literature,humanistic,Apply,AA,informed,comprehensive_mastery,guided
+P0823,Computer Science,formal,Understand,RU,misinformed,skill_building,collaborative
+P0824,Psychology,natural,Understand,RU,novice,conceptual_orientation,guided
+P0825,Psychology,natural,Evaluate,EC,informed,skill_building,autonomous
+P0826,Art History,humanistic,Create,EC,informed,comprehensive_mastery,collaborative
+P0827,Ethics,humanistic,Understand,RU,misinformed,competency_development,autonomous
+P0828,Computer Science,formal,Understand,RU,novice,comprehensive_mastery,collaborative
+P0829,Psychology,natural,Analyze,AA,informed,skill_building,autonomous
+P0830,Biology,natural,Apply,AA,novice,comprehensive_mastery,autonomous
+P0831,Art History,humanistic,Remember,RU,informed,skill_building,collaborative
+P0832,Ethics,humanistic,Analyze,AA,misinformed,skill_building,guided
+P0833,Biology,natural,Apply,AA,informed,competency_development,guided
+P0834,Physics,formal,Create,EC,informed,competency_development,guided
+P0835,Sociology,applied,Create,EC,informed,conceptual_orientation,guided
+P0836,Biology,natural,Understand,RU,novice,conceptual_orientation,autonomous
+P0837,Ethics,humanistic,Create,EC,misinformed,conceptual_orientation,collaborative
+P0838,Art History,humanistic,Analyze,AA,informed,competency_development,autonomous
+P0839,Biology,natural,Evaluate,EC,novice,skill_building,guided
+P0840,Biology,natural,Evaluate,EC,novice,competency_development,collaborative
+P0841,Art History,humanistic,Create,EC,novice,skill_building,collaborative
+P0842,Physics,formal,Understand,RU,novice,conceptual_orientation,autonomous
+P0843,Biology,natural,Evaluate,EC,informed,skill_building,collaborative
+P0844,Computer Science,formal,Create,EC,informed,comprehensive_mastery,guided
+P0845,Computer Science,formal,Evaluate,EC,informed,skill_building,collaborative
+P0846,Literature,humanistic,Create,EC,misinformed,conceptual_orientation,autonomous
+P0847,Biology,natural,Analyze,AA,informed,comprehensive_mastery,collaborative
+P0848,Physics,formal,Remember,RU,misinformed,skill_building,guided
+P0849,Psychology,natural,Apply,AA,informed,comprehensive_mastery,guided
+P0850,Mathematics,formal,Evaluate,EC,informed,competency_development,autonomous
+P0851,History,humanistic,Apply,AA,misinformed,skill_building,autonomous
+P0852,History,humanistic,Evaluate,EC,informed,conceptual_orientation,collaborative
+P0853,Art History,humanistic,Apply,AA,informed,skill_building,autonomous
+P0854,Literature,humanistic,Apply,AA,novice,conceptual_orientation,guided
+P0855,Computer Science,formal,Create,EC,novice,conceptual_orientation,guided
+P0856,Psychology,natural,Create,EC,novice,conceptual_orientation,guided
+P0857,Psychology,natural,Evaluate,EC,misinformed,conceptual_orientation,collaborative
+P0858,Physics,formal,Analyze,AA,informed,skill_building,autonomous
+P0859,Literature,humanistic,Evaluate,EC,novice,skill_building,collaborative
+P0860,Ethics,humanistic,Remember,RU,misinformed,conceptual_orientation,autonomous
+P0861,Ethics,humanistic,Evaluate,EC,misinformed,comprehensive_mastery,collaborative
+P0862,Physics,formal,Create,EC,informed,competency_development,collaborative
+P0863,Art History,humanistic,Understand,RU,misinformed,comprehensive_mastery,collaborative
+P0864,Physics,formal,Create,EC,informed,comprehensive_mastery,autonomous
+P0865,Biology,natural,Analyze,AA,novice,competency_development,autonomous
+P0866,Biology,natural,Analyze,AA,novice,conceptual_orientation,collaborative
+P0867,Sociology,applied,Remember,RU,novice,conceptual_orientation,autonomous
+P0868,Mathematics,formal,Create,EC,novice,comprehensive_mastery,collaborative
+P0869,Ethics,humanistic,Remember,RU,informed,comprehensive_mastery,autonomous
+P0870,Psychology,natural,Apply,AA,misinformed,comprehensive_mastery,autonomous
+P0871,Art History,humanistic,Create,EC,informed,competency_development,autonomous
+P0872,Art History,humanistic,Evaluate,EC,misinformed,comprehensive_mastery,autonomous
+P0873,Art History,humanistic,Create,EC,misinformed,comprehensive_mastery,collaborative
+P0874,Literature,humanistic,Create,EC,misinformed,skill_building,autonomous
+P0875,Psychology,natural,Evaluate,EC,novice,conceptual_orientation,guided
+P0876,Biology,natural,Understand,RU,novice,competency_development,collaborative
+P0877,Biology,natural,Analyze,AA,informed,comprehensive_mastery,guided
+P0878,Computer Science,formal,Remember,RU,misinformed,competency_development,collaborative
+P0879,Literature,humanistic,Understand,RU,informed,competency_development,collaborative
+P0880,Art History,humanistic,Create,EC,novice,skill_building,guided
+P0881,Sociology,applied,Understand,RU,misinformed,skill_building,collaborative
+P0882,Physics,formal,Remember,RU,informed,comprehensive_mastery,guided
+P0883,Literature,humanistic,Analyze,AA,misinformed,conceptual_orientation,guided
+P0884,Sociology,applied,Remember,RU,informed,competency_development,autonomous
+P0885,History,humanistic,Apply,AA,misinformed,comprehensive_mastery,collaborative
+P0886,Computer Science,formal,Create,EC,informed,conceptual_orientation,guided
+P0887,Psychology,natural,Analyze,AA,informed,comprehensive_mastery,collaborative
+P0888,Mathematics,formal,Evaluate,EC,novice,comprehensive_mastery,guided
+P0889,Computer Science,formal,Evaluate,EC,informed,skill_building,guided
+P0890,Literature,humanistic,Create,EC,informed,skill_building,collaborative
+P0891,Computer Science,formal,Understand,RU,informed,skill_building,autonomous
+P0892,Physics,formal,Remember,RU,misinformed,comprehensive_mastery,autonomous
+P0893,Mathematics,formal,Apply,AA,novice,comprehensive_mastery,guided
+P0894,Sociology,applied,Analyze,AA,misinformed,comprehensive_mastery,autonomous
+P0895,History,humanistic,Apply,AA,novice,competency_development,collaborative
+P0896,Psychology,natural,Analyze,AA,misinformed,competency_development,guided
+P0897,Literature,humanistic,Apply,AA,informed,skill_building,guided
+P0898,History,humanistic,Understand,RU,misinformed,skill_building,guided
+P0899,Biology,natural,Evaluate,EC,novice,skill_building,collaborative
+P0900,Art History,humanistic,Understand,RU,misinformed,comprehensive_mastery,guided
+P0901,Mathematics,formal,Remember,RU,informed,skill_building,autonomous
+P0902,Art History,humanistic,Evaluate,EC,misinformed,skill_building,collaborative
+P0903,Biology,natural,Analyze,AA,novice,conceptual_orientation,guided
+P0904,Computer Science,formal,Evaluate,EC,informed,comprehensive_mastery,autonomous
+P0905,Biology,natural,Create,EC,misinformed,conceptual_orientation,collaborative
+P0906,Literature,humanistic,Remember,RU,misinformed,competency_development,guided
+P0907,Ethics,humanistic,Apply,AA,misinformed,competency_development,collaborative
+P0908,Art History,humanistic,Apply,AA,novice,conceptual_orientation,guided
+P0909,Computer Science,formal,Create,EC,novice,conceptual_orientation,collaborative
+P0910,Literature,humanistic,Remember,RU,informed,competency_development,autonomous
+P0911,Sociology,applied,Remember,RU,novice,skill_building,autonomous
+P0912,Sociology,applied,Understand,RU,misinformed,conceptual_orientation,collaborative
+P0913,History,humanistic,Understand,RU,informed,competency_development,collaborative
+P0914,Physics,formal,Analyze,AA,misinformed,skill_building,guided
+P0915,Computer Science,formal,Analyze,AA,novice,comprehensive_mastery,autonomous
+P0916,Computer Science,formal,Evaluate,EC,misinformed,conceptual_orientation,autonomous
+P0917,Physics,formal,Remember,RU,misinformed,comprehensive_mastery,collaborative
+P0918,Literature,humanistic,Understand,RU,novice,conceptual_orientation,collaborative
+P0919,Ethics,humanistic,Apply,AA,novice,comprehensive_mastery,guided
+P0920,Mathematics,formal,Analyze,AA,novice,comprehensive_mastery,guided
+P0921,Ethics,humanistic,Analyze,AA,novice,comprehensive_mastery,autonomous
+P0922,Mathematics,formal,Evaluate,EC,misinformed,comprehensive_mastery,collaborative
+P0923,Physics,formal,Create,EC,novice,competency_development,autonomous
+P0924,Literature,humanistic,Apply,AA,novice,skill_building,guided
+P0925,Art History,humanistic,Create,EC,misinformed,conceptual_orientation,autonomous
+P0926,Psychology,natural,Create,EC,misinformed,competency_development,autonomous
+P0927,Art History,humanistic,Create,EC,misinformed,comprehensive_mastery,guided
+P0928,Art History,humanistic,Understand,RU,informed,comprehensive_mastery,autonomous
+P0929,Psychology,natural,Apply,AA,informed,comprehensive_mastery,autonomous
+P0930,Art History,humanistic,Apply,AA,misinformed,conceptual_orientation,autonomous
+P0931,History,humanistic,Understand,RU,misinformed,comprehensive_mastery,collaborative
+P0932,Art History,humanistic,Understand,RU,informed,skill_building,collaborative
+P0933,Art History,humanistic,Understand,RU,misinformed,conceptual_orientation,autonomous
+P0934,Ethics,humanistic,Create,EC,novice,competency_development,collaborative
+P0935,Physics,formal,Apply,AA,novice,skill_building,collaborative
+P0936,Physics,formal,Create,EC,misinformed,skill_building,collaborative
+P0937,Biology,natural,Apply,AA,informed,conceptual_orientation,collaborative
+P0938,Physics,formal,Apply,AA,informed,competency_development,collaborative
+P0939,Literature,humanistic,Remember,RU,informed,conceptual_orientation,collaborative
+P0940,Psychology,natural,Analyze,AA,novice,competency_development,autonomous
+P0941,History,humanistic,Analyze,AA,misinformed,competency_development,collaborative
+P0942,Ethics,humanistic,Remember,RU,misinformed,comprehensive_mastery,collaborative
+P0943,Ethics,humanistic,Apply,AA,misinformed,comprehensive_mastery,guided
+P0944,Computer Science,formal,Evaluate,EC,informed,conceptual_orientation,autonomous
+P0945,Mathematics,formal,Understand,RU,informed,conceptual_orientation,guided
+P0946,Mathematics,formal,Apply,AA,novice,competency_development,autonomous
+P0947,Literature,humanistic,Understand,RU,misinformed,skill_building,collaborative
+P0948,Computer Science,formal,Remember,RU,informed,comprehensive_mastery,collaborative
+P0949,Computer Science,formal,Create,EC,informed,skill_building,autonomous
+P0950,History,humanistic,Analyze,AA,novice,conceptual_orientation,autonomous
+P0951,Biology,natural,Analyze,AA,novice,comprehensive_mastery,guided
+P0952,Ethics,humanistic,Remember,RU,novice,conceptual_orientation,guided
+P0953,Physics,formal,Analyze,AA,informed,skill_building,collaborative
+P0954,Physics,formal,Create,EC,misinformed,competency_development,collaborative
+P0955,Psychology,natural,Understand,RU,misinformed,comprehensive_mastery,autonomous
+P0956,History,humanistic,Remember,RU,misinformed,competency_development,autonomous
+P0957,Art History,humanistic,Understand,RU,misinformed,conceptual_orientation,collaborative
+P0958,Mathematics,formal,Remember,RU,novice,comprehensive_mastery,autonomous
+P0959,Art History,humanistic,Apply,AA,informed,competency_development,collaborative
+P0960,Computer Science,formal,Analyze,AA,misinformed,conceptual_orientation,collaborative
+P0961,Psychology,natural,Evaluate,EC,informed,skill_building,guided
+P0962,Mathematics,formal,Evaluate,EC,misinformed,comprehensive_mastery,autonomous
+P0963,Psychology,natural,Evaluate,EC,novice,comprehensive_mastery,guided
+P0964,Mathematics,formal,Understand,RU,misinformed,skill_building,guided
+P0965,Art History,humanistic,Analyze,AA,novice,skill_building,guided
+P0966,Physics,formal,Analyze,AA,novice,conceptual_orientation,autonomous
+P0967,Psychology,natural,Analyze,AA,misinformed,conceptual_orientation,guided
+P0968,Literature,humanistic,Understand,RU,informed,skill_building,guided
+P0969,History,humanistic,Evaluate,EC,misinformed,comprehensive_mastery,collaborative
+P0970,Ethics,humanistic,Remember,RU,novice,competency_development,autonomous
+P0971,Literature,humanistic,Analyze,AA,misinformed,skill_building,autonomous
+P0972,History,humanistic,Understand,RU,novice,skill_building,autonomous
+P0973,Computer Science,formal,Understand,RU,informed,competency_development,collaborative
+P0974,Ethics,humanistic,Understand,RU,novice,competency_development,collaborative
+P0975,Mathematics,formal,Create,EC,novice,skill_building,autonomous
+P0976,Computer Science,formal,Understand,RU,informed,conceptual_orientation,collaborative
+P0977,Computer Science,formal,Understand,RU,informed,skill_building,collaborative
+P0978,History,humanistic,Understand,RU,informed,skill_building,collaborative
+P0979,Psychology,natural,Understand,RU,novice,skill_building,collaborative
+P0980,Psychology,natural,Create,EC,misinformed,skill_building,guided
+P0981,History,humanistic,Apply,AA,informed,conceptual_orientation,guided
+P0982,Psychology,natural,Apply,AA,informed,competency_development,collaborative
+P0983,Ethics,humanistic,Understand,RU,informed,conceptual_orientation,autonomous
+P0984,Sociology,applied,Analyze,AA,informed,skill_building,collaborative
+P0985,History,humanistic,Understand,RU,novice,competency_development,collaborative
+P0986,Art History,humanistic,Evaluate,EC,informed,conceptual_orientation,autonomous
+P0987,Ethics,humanistic,Evaluate,EC,informed,comprehensive_mastery,guided
+P0988,Computer Science,formal,Create,EC,misinformed,competency_development,autonomous
+P0989,Ethics,humanistic,Evaluate,EC,informed,comprehensive_mastery,collaborative
+P0990,Sociology,applied,Evaluate,EC,novice,competency_development,collaborative
+P0991,Psychology,natural,Evaluate,EC,informed,skill_building,collaborative
+P0992,History,humanistic,Apply,AA,novice,comprehensive_mastery,autonomous
+P0993,History,humanistic,Apply,AA,informed,skill_building,guided
+P0994,Sociology,applied,Analyze,AA,informed,skill_building,autonomous
+P0995,Computer Science,formal,Analyze,AA,informed,competency_development,guided
+P0996,Ethics,humanistic,Understand,RU,misinformed,conceptual_orientation,guided
+P0997,Physics,formal,Remember,RU,novice,competency_development,autonomous
+P0998,Physics,formal,Apply,AA,misinformed,conceptual_orientation,collaborative
+P0999,History,humanistic,Apply,AA,novice,comprehensive_mastery,collaborative
+P1000,Sociology,applied,Apply,AA,novice,comprehensive_mastery,guided
+P1001,Ethics,humanistic,Understand,RU,novice,competency_development,guided
+P1002,Art History,humanistic,Apply,AA,informed,skill_building,collaborative
+P1003,Physics,formal,Remember,RU,misinformed,competency_development,autonomous
+P1004,Literature,humanistic,Analyze,AA,informed,skill_building,autonomous
+P1005,Mathematics,formal,Analyze,AA,misinformed,comprehensive_mastery,guided
+P1006,Physics,formal,Understand,RU,informed,conceptual_orientation,guided
+P1007,Mathematics,formal,Analyze,AA,novice,comprehensive_mastery,collaborative
+P1008,Biology,natural,Evaluate,EC,misinformed,competency_development,autonomous
+P1009,Ethics,humanistic,Evaluate,EC,novice,competency_development,guided
+P1010,Sociology,applied,Apply,AA,misinformed,comprehensive_mastery,autonomous
+P1011,Physics,formal,Understand,RU,informed,skill_building,collaborative
+P1012,Sociology,applied,Remember,RU,novice,competency_development,collaborative
+P1013,Biology,natural,Analyze,AA,informed,competency_development,guided
+P1014,Ethics,humanistic,Evaluate,EC,misinformed,competency_development,collaborative
+P1015,Physics,formal,Evaluate,EC,informed,skill_building,autonomous
+P1016,Mathematics,formal,Apply,AA,informed,competency_development,guided
+P1017,Sociology,applied,Analyze,AA,novice,comprehensive_mastery,guided
+P1018,History,humanistic,Understand,RU,informed,comprehensive_mastery,guided
+P1019,History,humanistic,Create,EC,informed,competency_development,autonomous
+P1020,Ethics,humanistic,Understand,RU,novice,conceptual_orientation,autonomous
+P1021,History,humanistic,Understand,RU,informed,competency_development,autonomous
+P1022,Mathematics,formal,Create,EC,misinformed,skill_building,autonomous
+P1023,Biology,natural,Remember,RU,informed,competency_development,collaborative
+P1024,Art History,humanistic,Evaluate,EC,novice,conceptual_orientation,guided
+P1025,Physics,formal,Understand,RU,misinformed,skill_building,autonomous
+P1026,History,humanistic,Apply,AA,misinformed,competency_development,autonomous
+P1027,Computer Science,formal,Analyze,AA,misinformed,comprehensive_mastery,autonomous
+P1028,Physics,formal,Understand,RU,informed,competency_development,collaborative
+P1029,Art History,humanistic,Remember,RU,novice,competency_development,guided
+P1030,Physics,formal,Remember,RU,misinformed,competency_development,collaborative
+P1031,Mathematics,formal,Analyze,AA,misinformed,comprehensive_mastery,collaborative
+P1032,Biology,natural,Remember,RU,novice,competency_development,autonomous
+P1033,Physics,formal,Apply,AA,informed,comprehensive_mastery,collaborative
+P1034,Biology,natural,Create,EC,misinformed,competency_development,guided
+P1035,Literature,humanistic,Create,EC,informed,skill_building,autonomous
+P1036,Ethics,humanistic,Create,EC,informed,conceptual_orientation,guided
+P1037,History,humanistic,Apply,AA,misinformed,competency_development,guided
+P1038,Physics,formal,Understand,RU,informed,conceptual_orientation,autonomous
+P1039,Art History,humanistic,Understand,RU,informed,skill_building,guided
+P1040,Literature,humanistic,Apply,AA,novice,conceptual_orientation,autonomous
+P1041,Computer Science,formal,Analyze,AA,informed,conceptual_orientation,guided
+P1042,Psychology,natural,Create,EC,informed,conceptual_orientation,autonomous
+P1043,Mathematics,formal,Evaluate,EC,misinformed,skill_building,guided
+P1044,Literature,humanistic,Create,EC,informed,competency_development,collaborative
+P1045,Biology,natural,Analyze,AA,misinformed,comprehensive_mastery,autonomous
+P1046,Sociology,applied,Remember,RU,misinformed,comprehensive_mastery,guided
+P1047,Literature,humanistic,Create,EC,novice,competency_development,collaborative
+P1048,Mathematics,formal,Analyze,AA,misinformed,competency_development,collaborative
+P1049,Sociology,applied,Analyze,AA,informed,conceptual_orientation,autonomous
+P1050,History,humanistic,Evaluate,EC,novice,competency_development,autonomous
+P1051,Psychology,natural,Evaluate,EC,informed,competency_development,guided
+P1052,Sociology,applied,Analyze,AA,misinformed,competency_development,guided
+P1053,Biology,natural,Evaluate,EC,misinformed,comprehensive_mastery,autonomous
+P1054,History,humanistic,Understand,RU,novice,conceptual_orientation,guided
+P1055,Biology,natural,Create,EC,informed,conceptual_orientation,guided
+P1056,History,humanistic,Create,EC,misinformed,skill_building,collaborative
+P1057,Psychology,natural,Evaluate,EC,novice,skill_building,guided
+P1058,Art History,humanistic,Remember,RU,misinformed,skill_building,collaborative
+P1059,History,humanistic,Understand,RU,informed,skill_building,guided
+P1060,Mathematics,formal,Analyze,AA,misinformed,competency_development,guided
+P1061,Sociology,applied,Understand,RU,novice,competency_development,autonomous
+P1062,Mathematics,formal,Evaluate,EC,novice,conceptual_orientation,guided
+P1063,Psychology,natural,Remember,RU,novice,comprehensive_mastery,guided
+P1064,Computer Science,formal,Remember,RU,informed,skill_building,autonomous
+P1065,Sociology,applied,Apply,AA,novice,comprehensive_mastery,collaborative
+P1066,Mathematics,formal,Understand,RU,misinformed,conceptual_orientation,collaborative
+P1067,Ethics,humanistic,Analyze,AA,informed,skill_building,guided
+P1068,Literature,humanistic,Apply,AA,novice,competency_development,collaborative
+P1069,Biology,natural,Evaluate,EC,misinformed,conceptual_orientation,autonomous
+P1070,Psychology,natural,Analyze,AA,informed,comprehensive_mastery,autonomous
+P1071,Biology,natural,Remember,RU,misinformed,comprehensive_mastery,collaborative
+P1072,Biology,natural,Create,EC,novice,conceptual_orientation,collaborative
+P1073,Mathematics,formal,Apply,AA,informed,comprehensive_mastery,autonomous
+P1074,Physics,formal,Evaluate,EC,novice,skill_building,collaborative
+P1075,Literature,humanistic,Analyze,AA,informed,comprehensive_mastery,guided
+P1076,Biology,natural,Remember,RU,informed,competency_development,guided
+P1077,Literature,humanistic,Remember,RU,novice,comprehensive_mastery,collaborative
+P1078,History,humanistic,Create,EC,misinformed,conceptual_orientation,collaborative
+P1079,History,humanistic,Evaluate,EC,informed,skill_building,collaborative
+P1080,History,humanistic,Analyze,AA,misinformed,skill_building,guided
+P1081,Ethics,humanistic,Understand,RU,misinformed,skill_building,autonomous
+P1082,Psychology,natural,Analyze,AA,informed,competency_development,autonomous
+P1083,History,humanistic,Analyze,AA,misinformed,comprehensive_mastery,guided
+P1084,Literature,humanistic,Remember,RU,misinformed,competency_development,autonomous
+P1085,Mathematics,formal,Evaluate,EC,misinformed,conceptual_orientation,collaborative
+P1086,Computer Science,formal,Evaluate,EC,novice,competency_development,collaborative
+P1087,Mathematics,formal,Understand,RU,misinformed,comprehensive_mastery,guided
+P1088,Sociology,applied,Understand,RU,misinformed,competency_development,guided
+P1089,Sociology,applied,Understand,RU,misinformed,conceptual_orientation,guided
+P1090,Physics,formal,Analyze,AA,misinformed,comprehensive_mastery,collaborative
+P1091,Sociology,applied,Remember,RU,misinformed,competency_development,guided
+P1092,Sociology,applied,Remember,RU,misinformed,skill_building,guided
+P1093,Biology,natural,Apply,AA,misinformed,conceptual_orientation,autonomous
+P1094,Computer Science,formal,Create,EC,novice,comprehensive_mastery,guided
+P1095,Computer Science,formal,Understand,RU,misinformed,conceptual_orientation,guided
+P1096,History,humanistic,Evaluate,EC,misinformed,conceptual_orientation,autonomous
+P1097,Literature,humanistic,Evaluate,EC,misinformed,competency_development,autonomous
+P1098,Literature,humanistic,Remember,RU,informed,comprehensive_mastery,guided
+P1099,Art History,humanistic,Understand,RU,misinformed,competency_development,collaborative
+P1100,Biology,natural,Remember,RU,novice,conceptual_orientation,autonomous
+P1101,History,humanistic,Apply,AA,misinformed,conceptual_orientation,guided
+P1102,Ethics,humanistic,Evaluate,EC,informed,competency_development,guided
+P1103,Computer Science,formal,Understand,RU,novice,competency_development,collaborative
+P1104,Sociology,applied,Evaluate,EC,novice,skill_building,autonomous
+P1105,Sociology,applied,Analyze,AA,novice,competency_development,guided
+P1106,Psychology,natural,Evaluate,EC,misinformed,conceptual_orientation,guided
+P1107,Literature,humanistic,Analyze,AA,misinformed,competency_development,collaborative
+P1108,Ethics,humanistic,Remember,RU,misinformed,conceptual_orientation,guided
+P1109,Ethics,humanistic,Apply,AA,informed,comprehensive_mastery,collaborative
+P1110,Psychology,natural,Create,EC,misinformed,conceptual_orientation,autonomous
+P1111,Physics,formal,Evaluate,EC,informed,comprehensive_mastery,collaborative
+P1112,Mathematics,formal,Analyze,AA,informed,skill_building,guided
+P1113,History,humanistic,Remember,RU,misinformed,comprehensive_mastery,guided
+P1114,Physics,formal,Evaluate,EC,informed,conceptual_orientation,autonomous
+P1115,Art History,humanistic,Understand,RU,novice,comprehensive_mastery,collaborative
+P1116,Literature,humanistic,Evaluate,EC,informed,skill_building,autonomous
+P1117,Physics,formal,Remember,RU,novice,competency_development,guided
+P1118,History,humanistic,Analyze,AA,informed,competency_development,collaborative
+P1119,Biology,natural,Create,EC,misinformed,skill_building,guided
+P1120,History,humanistic,Evaluate,EC,novice,skill_building,guided
+P1121,Psychology,natural,Evaluate,EC,misinformed,competency_development,autonomous
+P1122,Computer Science,formal,Evaluate,EC,novice,conceptual_orientation,collaborative
+P1123,Ethics,humanistic,Create,EC,novice,competency_development,autonomous
+P1124,Art History,humanistic,Understand,RU,misinformed,skill_building,autonomous
+P1125,Mathematics,formal,Remember,RU,informed,competency_development,guided
+P1126,Biology,natural,Understand,RU,novice,comprehensive_mastery,autonomous
+P1127,Literature,humanistic,Create,EC,novice,conceptual_orientation,guided
+P1128,Psychology,natural,Remember,RU,informed,comprehensive_mastery,autonomous
+P1129,Computer Science,formal,Remember,RU,informed,comprehensive_mastery,guided
+P1130,Sociology,applied,Remember,RU,novice,comprehensive_mastery,guided
+P1131,Ethics,humanistic,Analyze,AA,novice,skill_building,autonomous
+P1132,Literature,humanistic,Analyze,AA,misinformed,comprehensive_mastery,guided
+P1133,Physics,formal,Apply,AA,misinformed,conceptual_orientation,guided
+P1134,Mathematics,formal,Remember,RU,misinformed,skill_building,autonomous
+P1135,Ethics,humanistic,Create,EC,misinformed,comprehensive_mastery,autonomous
+P1136,History,humanistic,Remember,RU,informed,competency_development,guided
+P1137,Computer Science,formal,Evaluate,EC,novice,comprehensive_mastery,collaborative
+P1138,Computer Science,formal,Analyze,AA,misinformed,comprehensive_mastery,guided
+P1139,History,humanistic,Analyze,AA,informed,skill_building,autonomous
+P1140,Biology,natural,Remember,RU,misinformed,conceptual_orientation,guided
+P1141,Psychology,natural,Analyze,AA,misinformed,conceptual_orientation,collaborative
+P1142,Computer Science,formal,Understand,RU,novice,conceptual_orientation,autonomous
+P1143,History,humanistic,Evaluate,EC,novice,competency_development,collaborative
+P1144,Literature,humanistic,Evaluate,EC,novice,competency_development,guided
+P1145,Biology,natural,Evaluate,EC,misinformed,comprehensive_mastery,collaborative
+P1146,Physics,formal,Evaluate,EC,novice,skill_building,guided
+P1147,Sociology,applied,Apply,AA,informed,skill_building,collaborative
+P1148,Sociology,applied,Create,EC,informed,comprehensive_mastery,guided
+P1149,Sociology,applied,Apply,AA,informed,conceptual_orientation,guided
+P1150,Art History,humanistic,Evaluate,EC,novice,comprehensive_mastery,collaborative
+P1151,Psychology,natural,Evaluate,EC,informed,competency_development,autonomous
+P1152,History,humanistic,Create,EC,novice,comprehensive_mastery,collaborative
+P1153,Mathematics,formal,Apply,AA,misinformed,skill_building,collaborative
+P1154,Physics,formal,Understand,RU,misinformed,comprehensive_mastery,collaborative
+P1155,Psychology,natural,Remember,RU,novice,competency_development,guided
+P1156,Ethics,humanistic,Understand,RU,novice,skill_building,autonomous
+P1157,Psychology,natural,Apply,AA,misinformed,comprehensive_mastery,guided
+P1158,Mathematics,formal,Remember,RU,misinformed,comprehensive_mastery,autonomous
+P1159,Computer Science,formal,Apply,AA,misinformed,competency_development,collaborative
+P1160,Ethics,humanistic,Remember,RU,misinformed,comprehensive_mastery,autonomous
+P1161,History,humanistic,Apply,AA,informed,comprehensive_mastery,autonomous
+P1162,Sociology,applied,Analyze,AA,novice,skill_building,autonomous
+P1163,Psychology,natural,Remember,RU,informed,conceptual_orientation,autonomous
+P1164,Physics,formal,Remember,RU,novice,conceptual_orientation,guided
+P1165,Computer Science,formal,Understand,RU,informed,comprehensive_mastery,autonomous
+P1166,Art History,humanistic,Remember,RU,informed,conceptual_orientation,guided
+P1167,Literature,humanistic,Analyze,AA,informed,conceptual_orientation,autonomous
+P1168,Psychology,natural,Analyze,AA,novice,comprehensive_mastery,guided
+P1169,Literature,humanistic,Apply,AA,misinformed,comprehensive_mastery,guided
+P1170,History,humanistic,Remember,RU,novice,conceptual_orientation,autonomous
+P1171,Ethics,humanistic,Understand,RU,misinformed,conceptual_orientation,autonomous
+P1172,Physics,formal,Create,EC,misinformed,comprehensive_mastery,autonomous
+P1173,Computer Science,formal,Understand,RU,informed,comprehensive_mastery,collaborative
+P1174,Literature,humanistic,Evaluate,EC,novice,competency_development,autonomous
+P1175,Sociology,applied,Remember,RU,informed,skill_building,guided
+P1176,Biology,natural,Apply,AA,novice,skill_building,collaborative
+P1177,Sociology,applied,Create,EC,novice,competency_development,autonomous
+P1178,Computer Science,formal,Analyze,AA,misinformed,comprehensive_mastery,collaborative
+P1179,Literature,humanistic,Evaluate,EC,misinformed,comprehensive_mastery,collaborative
+P1180,Biology,natural,Understand,RU,informed,competency_development,autonomous
+P1181,Ethics,humanistic,Evaluate,EC,informed,conceptual_orientation,guided
+P1182,Sociology,applied,Remember,RU,informed,skill_building,autonomous
+P1183,Art History,humanistic,Remember,RU,informed,skill_building,autonomous
+P1184,History,humanistic,Understand,RU,misinformed,skill_building,collaborative
+P1185,Ethics,humanistic,Create,EC,informed,conceptual_orientation,collaborative
+P1186,Ethics,humanistic,Understand,RU,novice,conceptual_orientation,collaborative
+P1187,Literature,humanistic,Understand,RU,novice,comprehensive_mastery,guided
+P1188,Ethics,humanistic,Create,EC,misinformed,skill_building,collaborative
+P1189,Biology,natural,Apply,AA,novice,conceptual_orientation,collaborative
+P1190,Ethics,humanistic,Apply,AA,novice,conceptual_orientation,collaborative
+P1191,Sociology,applied,Evaluate,EC,misinformed,competency_development,autonomous
+P1192,Ethics,humanistic,Remember,RU,misinformed,competency_development,guided
+P1193,Literature,humanistic,Create,EC,misinformed,competency_development,collaborative
+P1194,Ethics,humanistic,Apply,AA,informed,conceptual_orientation,collaborative
+P1195,Computer Science,formal,Remember,RU,misinformed,conceptual_orientation,guided
+P1196,History,humanistic,Understand,RU,novice,comprehensive_mastery,guided
+P1197,Literature,humanistic,Remember,RU,informed,competency_development,guided
+P1198,Biology,natural,Apply,AA,informed,skill_building,collaborative
+P1199,Biology,natural,Apply,AA,informed,competency_development,collaborative
+P1200,Literature,humanistic,Analyze,AA,informed,skill_building,collaborative
+P1201,Biology,natural,Understand,RU,misinformed,competency_development,guided
+P1202,History,humanistic,Create,EC,informed,conceptual_orientation,collaborative
+P1203,Sociology,applied,Apply,AA,informed,competency_development,guided
+P1204,History,humanistic,Remember,RU,misinformed,skill_building,guided
+P1205,Art History,humanistic,Evaluate,EC,novice,competency_development,collaborative
+P1206,Computer Science,formal,Remember,RU,informed,skill_building,collaborative
+P1207,Computer Science,formal,Understand,RU,novice,skill_building,guided
+P1208,Literature,humanistic,Apply,AA,informed,skill_building,autonomous
+P1209,Mathematics,formal,Remember,RU,novice,competency_development,collaborative
+P1210,Sociology,applied,Analyze,AA,informed,conceptual_orientation,collaborative
+P1211,Physics,formal,Create,EC,informed,conceptual_orientation,collaborative
+P1212,Biology,natural,Apply,AA,misinformed,comprehensive_mastery,autonomous
+P1213,Art History,humanistic,Remember,RU,novice,skill_building,guided
+P1214,Psychology,natural,Understand,RU,novice,competency_development,collaborative
+P1215,Literature,humanistic,Evaluate,EC,informed,skill_building,collaborative
+P1216,Ethics,humanistic,Analyze,AA,misinformed,conceptual_orientation,collaborative
+P1217,Biology,natural,Create,EC,informed,skill_building,collaborative
+P1218,Psychology,natural,Understand,RU,novice,comprehensive_mastery,collaborative
+P1219,Physics,formal,Remember,RU,misinformed,conceptual_orientation,autonomous
+P1220,Literature,humanistic,Remember,RU,misinformed,comprehensive_mastery,collaborative
+P1221,Physics,formal,Apply,AA,informed,competency_development,guided
+P1222,Literature,humanistic,Apply,AA,misinformed,conceptual_orientation,collaborative
+P1223,Psychology,natural,Apply,AA,misinformed,conceptual_orientation,collaborative
+P1224,Art History,humanistic,Create,EC,misinformed,skill_building,autonomous
+P1225,Computer Science,formal,Remember,RU,misinformed,skill_building,collaborative
+P1226,Art History,humanistic,Evaluate,EC,informed,competency_development,guided
+P1227,Literature,humanistic,Evaluate,EC,misinformed,skill_building,guided
+P1228,Biology,natural,Understand,RU,misinformed,competency_development,collaborative
+P1229,Literature,humanistic,Remember,RU,novice,competency_development,autonomous
+P1230,Sociology,applied,Remember,RU,misinformed,competency_development,autonomous
+P1231,Physics,formal,Remember,RU,informed,competency_development,collaborative
+P1232,History,humanistic,Remember,RU,misinformed,comprehensive_mastery,autonomous
+P1233,Literature,humanistic,Understand,RU,informed,comprehensive_mastery,collaborative
+P1234,Art History,humanistic,Evaluate,EC,novice,skill_building,collaborative
+P1235,Literature,humanistic,Understand,RU,misinformed,comprehensive_mastery,guided
+P1236,Computer Science,formal,Understand,RU,informed,conceptual_orientation,autonomous
+P1237,Biology,natural,Create,EC,novice,skill_building,collaborative
+P1238,Ethics,humanistic,Evaluate,EC,informed,competency_development,autonomous
+P1239,Mathematics,formal,Apply,AA,informed,conceptual_orientation,collaborative
+P1240,Biology,natural,Create,EC,informed,comprehensive_mastery,autonomous
+P1241,Sociology,applied,Understand,RU,novice,conceptual_orientation,collaborative
+P1242,Art History,humanistic,Understand,RU,informed,conceptual_orientation,guided
+P1243,Literature,humanistic,Create,EC,misinformed,conceptual_orientation,guided
+P1244,Biology,natural,Create,EC,misinformed,comprehensive_mastery,collaborative
+P1245,Psychology,natural,Understand,RU,informed,conceptual_orientation,collaborative
+P1246,Ethics,humanistic,Evaluate,EC,informed,skill_building,autonomous
+P1247,Computer Science,formal,Create,EC,misinformed,competency_development,collaborative
+P1248,Sociology,applied,Understand,RU,informed,comprehensive_mastery,autonomous
+P1249,Physics,formal,Analyze,AA,informed,competency_development,guided
+P1250,Sociology,applied,Evaluate,EC,informed,conceptual_orientation,autonomous
+P1251,Art History,humanistic,Evaluate,EC,misinformed,competency_development,guided
+P1252,Sociology,applied,Create,EC,misinformed,competency_development,collaborative
+P1253,Biology,natural,Remember,RU,misinformed,conceptual_orientation,autonomous
+P1254,History,humanistic,Evaluate,EC,misinformed,competency_development,collaborative
+P1255,Physics,formal,Evaluate,EC,misinformed,competency_development,autonomous
+P1256,Biology,natural,Analyze,AA,misinformed,skill_building,autonomous
+P1257,Art History,humanistic,Apply,AA,novice,conceptual_orientation,autonomous
+P1258,Art History,humanistic,Apply,AA,novice,competency_development,collaborative
+P1259,History,humanistic,Understand,RU,informed,skill_building,autonomous
+P1260,History,humanistic,Remember,RU,informed,comprehensive_mastery,collaborative
+P1261,History,humanistic,Evaluate,EC,informed,conceptual_orientation,guided
+P1262,Physics,formal,Analyze,AA,novice,competency_development,guided
+P1263,Psychology,natural,Remember,RU,informed,conceptual_orientation,guided
+P1264,Mathematics,formal,Apply,AA,misinformed,conceptual_orientation,guided
+P1265,Literature,humanistic,Apply,AA,novice,competency_development,guided
+P1266,Biology,natural,Evaluate,EC,novice,conceptual_orientation,guided
+P1267,Art History,humanistic,Remember,RU,novice,comprehensive_mastery,collaborative
+P1268,Computer Science,formal,Understand,RU,misinformed,conceptual_orientation,autonomous
+P1269,History,humanistic,Evaluate,EC,misinformed,comprehensive_mastery,guided
+P1270,Psychology,natural,Understand,RU,informed,skill_building,collaborative
+P1271,Mathematics,formal,Remember,RU,misinformed,conceptual_orientation,collaborative
+P1272,Biology,natural,Evaluate,EC,informed,skill_building,guided
+P1273,Literature,humanistic,Understand,RU,informed,skill_building,autonomous
+P1274,Mathematics,formal,Analyze,AA,misinformed,competency_development,autonomous
+P1275,Computer Science,formal,Apply,AA,informed,competency_development,collaborative
+P1276,Computer Science,formal,Evaluate,EC,informed,skill_building,autonomous
+P1277,Literature,humanistic,Apply,AA,misinformed,conceptual_orientation,guided
+P1278,Physics,formal,Create,EC,novice,competency_development,collaborative
+P1279,Computer Science,formal,Create,EC,misinformed,conceptual_orientation,collaborative
+P1280,Physics,formal,Analyze,AA,informed,comprehensive_mastery,autonomous
+P1281,Literature,humanistic,Understand,RU,misinformed,comprehensive_mastery,autonomous
+P1282,Mathematics,formal,Understand,RU,informed,skill_building,guided
+P1283,Physics,formal,Evaluate,EC,novice,comprehensive_mastery,autonomous
+P1284,Computer Science,formal,Remember,RU,informed,conceptual_orientation,guided
+P1285,Literature,humanistic,Analyze,AA,informed,comprehensive_mastery,collaborative
+P1286,Sociology,applied,Evaluate,EC,misinformed,skill_building,collaborative
+P1287,Sociology,applied,Analyze,AA,misinformed,competency_development,autonomous
+P1288,Biology,natural,Analyze,AA,misinformed,conceptual_orientation,autonomous
+P1289,Art History,humanistic,Apply,AA,informed,skill_building,guided
+P1290,Psychology,natural,Apply,AA,misinformed,skill_building,collaborative
+P1291,Mathematics,formal,Analyze,AA,informed,skill_building,autonomous
+P1292,Literature,humanistic,Evaluate,EC,novice,skill_building,guided
+P1293,Mathematics,formal,Create,EC,misinformed,competency_development,autonomous
+P1294,History,humanistic,Analyze,AA,informed,comprehensive_mastery,collaborative
+P1295,Art History,humanistic,Analyze,AA,novice,comprehensive_mastery,collaborative
+P1296,Physics,formal,Apply,AA,informed,competency_development,autonomous
+P1297,Physics,formal,Apply,AA,novice,comprehensive_mastery,autonomous
+P1298,Literature,humanistic,Analyze,AA,novice,skill_building,guided
+P1299,Psychology,natural,Understand,RU,misinformed,skill_building,autonomous
+P1300,Ethics,humanistic,Create,EC,novice,skill_building,collaborative
+P1301,Physics,formal,Remember,RU,informed,conceptual_orientation,autonomous
+P1302,Biology,natural,Apply,AA,misinformed,competency_development,guided
+P1303,Biology,natural,Create,EC,informed,skill_building,guided
+P1304,Ethics,humanistic,Evaluate,EC,informed,competency_development,collaborative
+P1305,Biology,natural,Create,EC,misinformed,skill_building,collaborative
+P1306,Sociology,applied,Evaluate,EC,misinformed,conceptual_orientation,collaborative
+P1307,Physics,formal,Create,EC,novice,comprehensive_mastery,collaborative
+P1308,Literature,humanistic,Remember,RU,novice,conceptual_orientation,collaborative
+P1309,Ethics,humanistic,Analyze,AA,informed,comprehensive_mastery,autonomous
+P1310,Sociology,applied,Analyze,AA,informed,skill_building,guided
+P1311,Art History,humanistic,Apply,AA,misinformed,conceptual_orientation,collaborative
+P1312,Mathematics,formal,Analyze,AA,novice,skill_building,autonomous
+P1313,Psychology,natural,Evaluate,EC,informed,conceptual_orientation,collaborative
+P1314,Art History,humanistic,Understand,RU,informed,skill_building,autonomous
+P1315,Ethics,humanistic,Remember,RU,informed,competency_development,autonomous
+P1316,Psychology,natural,Apply,AA,informed,conceptual_orientation,collaborative
+P1317,Psychology,natural,Remember,RU,novice,conceptual_orientation,collaborative
+P1318,Ethics,humanistic,Create,EC,informed,comprehensive_mastery,collaborative
+P1319,Physics,formal,Analyze,AA,novice,competency_development,autonomous
+P1320,Physics,formal,Evaluate,EC,informed,competency_development,guided
+P1321,Art History,humanistic,Analyze,AA,misinformed,comprehensive_mastery,guided
+P1322,Physics,formal,Create,EC,informed,conceptual_orientation,guided
+P1323,Mathematics,formal,Create,EC,informed,competency_development,collaborative
+P1324,Physics,formal,Create,EC,novice,skill_building,collaborative
+P1325,Ethics,humanistic,Create,EC,misinformed,competency_development,autonomous
+P1326,Art History,humanistic,Create,EC,informed,comprehensive_mastery,autonomous
+P1327,Psychology,natural,Create,EC,misinformed,comprehensive_mastery,collaborative
+P1328,Physics,formal,Remember,RU,misinformed,conceptual_orientation,guided
+P1329,Computer Science,formal,Remember,RU,misinformed,comprehensive_mastery,autonomous
+P1330,Physics,formal,Understand,RU,novice,comprehensive_mastery,guided
+P1331,Computer Science,formal,Apply,AA,informed,skill_building,guided
+P1332,Sociology,applied,Create,EC,misinformed,competency_development,guided
+P1333,Psychology,natural,Apply,AA,novice,comprehensive_mastery,guided
+P1334,Mathematics,formal,Understand,RU,novice,conceptual_orientation,autonomous
+P1335,Ethics,humanistic,Create,EC,novice,competency_development,guided
+P1336,Physics,formal,Analyze,AA,misinformed,conceptual_orientation,collaborative
+P1337,Mathematics,formal,Analyze,AA,misinformed,skill_building,guided
+P1338,Ethics,humanistic,Evaluate,EC,informed,skill_building,guided
+P1339,Ethics,humanistic,Analyze,AA,misinformed,comprehensive_mastery,guided
+P1340,Computer Science,formal,Understand,RU,novice,skill_building,collaborative
+P1341,Literature,humanistic,Create,EC,misinformed,skill_building,guided
+P1342,Biology,natural,Understand,RU,informed,skill_building,guided
+P1343,Physics,formal,Understand,RU,misinformed,conceptual_orientation,guided
+P1344,Physics,formal,Remember,RU,novice,competency_development,collaborative
+P1345,Ethics,humanistic,Apply,AA,misinformed,skill_building,autonomous
+P1346,Sociology,applied,Analyze,AA,informed,comprehensive_mastery,guided
+P1347,Computer Science,formal,Apply,AA,misinformed,conceptual_orientation,collaborative
+P1348,Physics,formal,Create,EC,misinformed,skill_building,autonomous
+P1349,Psychology,natural,Analyze,AA,informed,skill_building,guided
+P1350,Art History,humanistic,Understand,RU,informed,conceptual_orientation,autonomous
+P1351,Mathematics,formal,Create,EC,novice,comprehensive_mastery,autonomous
+P1352,Literature,humanistic,Evaluate,EC,misinformed,comprehensive_mastery,guided
+P1353,Literature,humanistic,Analyze,AA,misinformed,conceptual_orientation,autonomous
+P1354,Sociology,applied,Understand,RU,misinformed,skill_building,guided
+P1355,Biology,natural,Understand,RU,informed,comprehensive_mastery,autonomous
+P1356,Biology,natural,Create,EC,misinformed,competency_development,autonomous
+P1357,Physics,formal,Evaluate,EC,informed,skill_building,collaborative
+P1358,Computer Science,formal,Analyze,AA,novice,competency_development,collaborative
+P1359,Ethics,humanistic,Understand,RU,misinformed,comprehensive_mastery,collaborative
+P1360,Computer Science,formal,Understand,RU,novice,conceptual_orientation,collaborative
+P1361,Psychology,natural,Create,EC,novice,skill_building,autonomous
+P1362,Sociology,applied,Evaluate,EC,informed,competency_development,autonomous
+P1363,Biology,natural,Analyze,AA,misinformed,conceptual_orientation,collaborative
+P1364,Ethics,humanistic,Remember,RU,novice,comprehensive_mastery,autonomous
+P1365,Ethics,humanistic,Understand,RU,informed,competency_development,guided
+P1366,Psychology,natural,Apply,AA,informed,comprehensive_mastery,collaborative
+P1367,Computer Science,formal,Analyze,AA,novice,skill_building,guided
+P1368,Computer Science,formal,Create,EC,novice,comprehensive_mastery,autonomous
+P1369,Mathematics,formal,Evaluate,EC,informed,conceptual_orientation,autonomous
+P1370,Physics,formal,Understand,RU,novice,skill_building,autonomous
+P1371,Sociology,applied,Apply,AA,informed,skill_building,guided
+P1372,Biology,natural,Analyze,AA,novice,comprehensive_mastery,autonomous
+P1373,Art History,humanistic,Understand,RU,informed,competency_development,autonomous
+P1374,Psychology,natural,Remember,RU,novice,competency_development,autonomous
+P1375,Sociology,applied,Apply,AA,informed,skill_building,autonomous
+P1376,Physics,formal,Understand,RU,informed,conceptual_orientation,collaborative
+P1377,Literature,humanistic,Evaluate,EC,misinformed,skill_building,autonomous
+P1378,Art History,humanistic,Analyze,AA,misinformed,competency_development,autonomous
+P1379,Ethics,humanistic,Analyze,AA,novice,conceptual_orientation,autonomous
+P1380,Mathematics,formal,Evaluate,EC,misinformed,competency_development,guided
+P1381,Physics,formal,Analyze,AA,misinformed,competency_development,autonomous
+P1382,Ethics,humanistic,Understand,RU,novice,competency_development,autonomous
+P1383,Biology,natural,Evaluate,EC,informed,competency_development,collaborative
+P1384,Psychology,natural,Remember,RU,informed,competency_development,collaborative
+P1385,Psychology,natural,Remember,RU,novice,comprehensive_mastery,collaborative
+P1386,Mathematics,formal,Analyze,AA,misinformed,conceptual_orientation,guided
+P1387,Sociology,applied,Evaluate,EC,misinformed,competency_development,guided
+P1388,Psychology,natural,Apply,AA,misinformed,skill_building,guided
+P1389,Biology,natural,Apply,AA,misinformed,competency_development,collaborative
+P1390,History,humanistic,Remember,RU,informed,comprehensive_mastery,autonomous
+P1391,Mathematics,formal,Evaluate,EC,informed,skill_building,guided
+P1392,History,humanistic,Create,EC,novice,competency_development,collaborative
+P1393,Physics,formal,Evaluate,EC,misinformed,conceptual_orientation,autonomous
+P1394,History,humanistic,Understand,RU,novice,skill_building,guided
+P1395,Psychology,natural,Create,EC,informed,conceptual_orientation,guided
+P1396,Psychology,natural,Evaluate,EC,novice,competency_development,guided
+P1397,History,humanistic,Create,EC,novice,comprehensive_mastery,autonomous
+P1398,Ethics,humanistic,Understand,RU,misinformed,skill_building,guided
+P1399,Computer Science,formal,Remember,RU,novice,competency_development,guided
+P1400,Mathematics,formal,Analyze,AA,novice,competency_development,guided
+P1401,Art History,humanistic,Apply,AA,misinformed,competency_development,autonomous
+P1402,Ethics,humanistic,Apply,AA,misinformed,comprehensive_mastery,autonomous
+P1403,Literature,humanistic,Understand,RU,misinformed,conceptual_orientation,collaborative
+P1404,Biology,natural,Create,EC,informed,conceptual_orientation,collaborative
+P1405,Art History,humanistic,Remember,RU,novice,skill_building,collaborative
+P1406,Art History,humanistic,Remember,RU,novice,skill_building,autonomous
+P1407,Art History,humanistic,Analyze,AA,novice,competency_development,autonomous
+P1408,Psychology,natural,Apply,AA,novice,skill_building,collaborative
+P1409,Physics,formal,Understand,RU,misinformed,conceptual_orientation,autonomous
+P1410,Sociology,applied,Remember,RU,informed,conceptual_orientation,collaborative
+P1411,Sociology,applied,Remember,RU,informed,conceptual_orientation,guided
+P1412,Mathematics,formal,Understand,RU,informed,competency_development,collaborative
+P1413,Art History,humanistic,Apply,AA,novice,comprehensive_mastery,guided
+P1414,Psychology,natural,Create,EC,novice,skill_building,guided
+P1415,Literature,humanistic,Analyze,AA,novice,skill_building,autonomous
+P1416,Literature,humanistic,Understand,RU,novice,competency_development,autonomous
+P1417,History,humanistic,Remember,RU,novice,skill_building,collaborative
+P1418,Literature,humanistic,Apply,AA,misinformed,conceptual_orientation,autonomous
+P1419,Mathematics,formal,Create,EC,informed,skill_building,guided
+P1420,Psychology,natural,Remember,RU,informed,comprehensive_mastery,collaborative
+P1421,Ethics,humanistic,Apply,AA,misinformed,comprehensive_mastery,collaborative
+P1422,Art History,humanistic,Analyze,AA,informed,conceptual_orientation,guided
+P1423,Ethics,humanistic,Evaluate,EC,misinformed,skill_building,collaborative
+P1424,Psychology,natural,Evaluate,EC,misinformed,skill_building,guided
+P1425,Psychology,natural,Understand,RU,misinformed,comprehensive_mastery,guided
+P1426,Art History,humanistic,Create,EC,informed,skill_building,guided
+P1427,Physics,formal,Apply,AA,misinformed,competency_development,collaborative
+P1428,Computer Science,formal,Create,EC,novice,comprehensive_mastery,collaborative
+P1429,Mathematics,formal,Apply,AA,misinformed,comprehensive_mastery,autonomous
+P1430,Sociology,applied,Create,EC,misinformed,comprehensive_mastery,guided
+P1431,Computer Science,formal,Apply,AA,misinformed,conceptual_orientation,autonomous
+P1432,Biology,natural,Analyze,AA,informed,competency_development,autonomous
+P1433,Physics,formal,Understand,RU,informed,skill_building,guided
+P1434,Sociology,applied,Apply,AA,novice,skill_building,collaborative
+P1435,Computer Science,formal,Remember,RU,misinformed,conceptual_orientation,autonomous
+P1436,Computer Science,formal,Analyze,AA,novice,skill_building,autonomous
+P1437,History,humanistic,Apply,AA,informed,conceptual_orientation,autonomous
+P1438,Literature,humanistic,Analyze,AA,misinformed,comprehensive_mastery,collaborative
+P1439,Ethics,humanistic,Remember,RU,informed,comprehensive_mastery,guided
+P1440,History,humanistic,Understand,RU,misinformed,conceptual_orientation,guided
+P1441,History,humanistic,Analyze,AA,misinformed,conceptual_orientation,autonomous
+P1442,Computer Science,formal,Understand,RU,informed,conceptual_orientation,guided
+P1443,Literature,humanistic,Understand,RU,informed,comprehensive_mastery,guided
+P1444,Computer Science,formal,Create,EC,misinformed,comprehensive_mastery,collaborative
+P1445,Computer Science,formal,Create,EC,misinformed,competency_development,guided
+P1446,Literature,humanistic,Understand,RU,misinformed,competency_development,collaborative
+P1447,Mathematics,formal,Understand,RU,informed,conceptual_orientation,autonomous
+P1448,Art History,humanistic,Apply,AA,informed,comprehensive_mastery,guided
+P1449,Literature,humanistic,Apply,AA,informed,conceptual_orientation,collaborative
+P1450,Physics,formal,Remember,RU,informed,conceptual_orientation,collaborative
+P1451,Psychology,natural,Evaluate,EC,misinformed,comprehensive_mastery,collaborative
+P1452,History,humanistic,Apply,AA,novice,skill_building,collaborative
+P1453,Psychology,natural,Create,EC,informed,skill_building,guided
+P1454,Biology,natural,Analyze,AA,informed,conceptual_orientation,autonomous
+P1455,Literature,humanistic,Remember,RU,misinformed,comprehensive_mastery,autonomous
+P1456,Computer Science,formal,Apply,AA,misinformed,comprehensive_mastery,autonomous
+P1457,Sociology,applied,Evaluate,EC,novice,conceptual_orientation,autonomous
+P1458,Mathematics,formal,Create,EC,novice,competency_development,collaborative
+P1459,History,humanistic,Understand,RU,informed,conceptual_orientation,collaborative
+P1460,History,humanistic,Create,EC,informed,comprehensive_mastery,autonomous
+P1461,Computer Science,formal,Analyze,AA,novice,conceptual_orientation,guided
+P1462,Physics,formal,Apply,AA,informed,skill_building,guided
+P1463,Computer Science,formal,Apply,AA,novice,comprehensive_mastery,collaborative
+P1464,Literature,humanistic,Create,EC,novice,comprehensive_mastery,autonomous
+P1465,Biology,natural,Understand,RU,informed,comprehensive_mastery,collaborative
+P1466,History,humanistic,Understand,RU,informed,conceptual_orientation,autonomous
+P1467,Mathematics,formal,Understand,RU,novice,competency_development,autonomous
+P1468,Biology,natural,Remember,RU,novice,competency_development,collaborative
+P1469,Psychology,natural,Remember,RU,misinformed,comprehensive_mastery,autonomous
+P1470,Computer Science,formal,Understand,RU,misinformed,skill_building,autonomous
+P1471,Art History,humanistic,Create,EC,novice,conceptual_orientation,guided
+P1472,Psychology,natural,Apply,AA,novice,conceptual_orientation,collaborative
+P1473,Sociology,applied,Create,EC,informed,competency_development,collaborative
+P1474,Sociology,applied,Analyze,AA,misinformed,skill_building,guided
+P1475,Psychology,natural,Evaluate,EC,novice,conceptual_orientation,autonomous
+P1476,Psychology,natural,Evaluate,EC,misinformed,competency_development,guided
+P1477,History,humanistic,Remember,RU,novice,competency_development,guided
+P1478,Literature,humanistic,Analyze,AA,informed,skill_building,guided
+P1479,Psychology,natural,Remember,RU,misinformed,skill_building,autonomous
+P1480,Mathematics,formal,Apply,AA,novice,conceptual_orientation,collaborative
+P1481,Physics,formal,Apply,AA,informed,skill_building,collaborative
+P1482,Sociology,applied,Evaluate,EC,informed,comprehensive_mastery,collaborative
+P1483,Literature,humanistic,Create,EC,misinformed,comprehensive_mastery,autonomous
+P1484,Literature,humanistic,Analyze,AA,informed,conceptual_orientation,guided
+P1485,Biology,natural,Apply,AA,informed,conceptual_orientation,guided
+P1486,Mathematics,formal,Create,EC,misinformed,competency_development,guided
+P1487,Physics,formal,Apply,AA,informed,conceptual_orientation,autonomous
+P1488,Art History,humanistic,Analyze,AA,informed,conceptual_orientation,autonomous
+P1489,Art History,humanistic,Remember,RU,misinformed,comprehensive_mastery,autonomous
+P1490,History,humanistic,Evaluate,EC,informed,comprehensive_mastery,autonomous
+P1491,Sociology,applied,Apply,AA,misinformed,skill_building,guided
+P1492,Literature,humanistic,Evaluate,EC,misinformed,competency_development,guided
+P1493,Art History,humanistic,Remember,RU,informed,conceptual_orientation,autonomous
+P1494,Sociology,applied,Analyze,AA,misinformed,conceptual_orientation,guided
+P1495,Sociology,applied,Analyze,AA,misinformed,skill_building,collaborative
+P1496,Mathematics,formal,Evaluate,EC,novice,comprehensive_mastery,collaborative
+P1497,Mathematics,formal,Understand,RU,novice,skill_building,guided
+P1498,Physics,formal,Apply,AA,novice,skill_building,guided
+P1499,Ethics,humanistic,Apply,AA,novice,competency_development,collaborative
+P1500,Mathematics,formal,Apply,AA,informed,competency_development,collaborative
+P1501,Literature,humanistic,Evaluate,EC,novice,comprehensive_mastery,autonomous
+P1502,Sociology,applied,Create,EC,novice,comprehensive_mastery,autonomous
+P1503,Computer Science,formal,Create,EC,novice,skill_building,guided
+P1504,Literature,humanistic,Remember,RU,informed,skill_building,collaborative
+P1505,Ethics,humanistic,Create,EC,misinformed,competency_development,guided
+P1506,Physics,formal,Understand,RU,misinformed,skill_building,guided
+P1507,Art History,humanistic,Evaluate,EC,misinformed,skill_building,autonomous
+P1508,Mathematics,formal,Analyze,AA,informed,comprehensive_mastery,autonomous
+P1509,Mathematics,formal,Remember,RU,misinformed,skill_building,guided
+P1510,Mathematics,formal,Remember,RU,informed,skill_building,guided
+P1511,Literature,humanistic,Remember,RU,misinformed,conceptual_orientation,guided
+P1512,Biology,natural,Create,EC,novice,comprehensive_mastery,collaborative
+P1513,History,humanistic,Remember,RU,misinformed,competency_development,guided
+P1514,Literature,humanistic,Create,EC,informed,skill_building,guided
+P1515,Mathematics,formal,Create,EC,misinformed,skill_building,collaborative
+P1516,Art History,humanistic,Analyze,AA,misinformed,skill_building,collaborative
+P1517,Psychology,natural,Analyze,AA,informed,comprehensive_mastery,guided
+P1518,Mathematics,formal,Apply,AA,misinformed,conceptual_orientation,collaborative
+P1519,Mathematics,formal,Understand,RU,novice,skill_building,autonomous
+P1520,History,humanistic,Apply,AA,misinformed,comprehensive_mastery,guided
+P1521,Mathematics,formal,Evaluate,EC,informed,conceptual_orientation,collaborative
+P1522,Biology,natural,Remember,RU,informed,conceptual_orientation,autonomous
+P1523,Literature,humanistic,Understand,RU,informed,conceptual_orientation,autonomous
+P1524,Ethics,humanistic,Remember,RU,novice,competency_development,collaborative
+P1525,Literature,humanistic,Apply,AA,misinformed,skill_building,collaborative
+P1526,Art History,humanistic,Evaluate,EC,misinformed,comprehensive_mastery,guided
+P1527,Psychology,natural,Remember,RU,misinformed,competency_development,collaborative
+P1528,Literature,humanistic,Understand,RU,informed,conceptual_orientation,collaborative
+P1529,Ethics,humanistic,Analyze,AA,misinformed,competency_development,collaborative
+P1530,Literature,humanistic,Analyze,AA,novice,comprehensive_mastery,collaborative
+P1531,Biology,natural,Apply,AA,misinformed,skill_building,autonomous
+P1532,History,humanistic,Remember,RU,informed,competency_development,autonomous
+P1533,Computer Science,formal,Evaluate,EC,misinformed,comprehensive_mastery,autonomous
+P1534,Art History,humanistic,Apply,AA,misinformed,comprehensive_mastery,autonomous
+P1535,Biology,natural,Evaluate,EC,informed,competency_development,guided
+P1536,Sociology,applied,Apply,AA,informed,conceptual_orientation,autonomous
+P1537,Psychology,natural,Apply,AA,informed,skill_building,collaborative
+P1538,Sociology,applied,Create,EC,novice,skill_building,autonomous
+P1539,Sociology,applied,Remember,RU,misinformed,skill_building,autonomous
+P1540,Computer Science,formal,Apply,AA,misinformed,skill_building,autonomous
+P1541,Computer Science,formal,Remember,RU,informed,competency_development,autonomous
+P1542,Mathematics,formal,Create,EC,novice,competency_development,guided
+P1543,Art History,humanistic,Create,EC,informed,skill_building,autonomous
+P1544,Physics,formal,Understand,RU,misinformed,competency_development,collaborative
+P1545,Sociology,applied,Remember,RU,misinformed,competency_development,collaborative
+P1546,Sociology,applied,Remember,RU,novice,comprehensive_mastery,collaborative
+P1547,Physics,formal,Analyze,AA,informed,comprehensive_mastery,guided
+P1548,Sociology,applied,Understand,RU,misinformed,comprehensive_mastery,guided
+P1549,Physics,formal,Analyze,AA,novice,skill_building,guided
+P1550,Psychology,natural,Create,EC,informed,comprehensive_mastery,autonomous
+P1551,Physics,formal,Create,EC,misinformed,comprehensive_mastery,collaborative
+P1552,Mathematics,formal,Create,EC,informed,skill_building,autonomous
+P1553,Physics,formal,Evaluate,EC,misinformed,skill_building,guided
+P1554,Biology,natural,Remember,RU,informed,skill_building,autonomous
+P1555,Psychology,natural,Evaluate,EC,misinformed,skill_building,autonomous
+P1556,Biology,natural,Analyze,AA,novice,skill_building,collaborative
+P1557,Physics,formal,Apply,AA,novice,conceptual_orientation,collaborative
+P1558,Art History,humanistic,Apply,AA,novice,comprehensive_mastery,collaborative
+P1559,Physics,formal,Remember,RU,novice,comprehensive_mastery,autonomous
+P1560,Ethics,humanistic,Evaluate,EC,misinformed,conceptual_orientation,autonomous
+P1561,Mathematics,formal,Create,EC,informed,conceptual_orientation,guided
+P1562,Art History,humanistic,Create,EC,novice,comprehensive_mastery,collaborative
+P1563,Psychology,natural,Understand,RU,novice,comprehensive_mastery,autonomous
+P1564,Biology,natural,Evaluate,EC,informed,comprehensive_mastery,guided
+P1565,History,humanistic,Remember,RU,novice,competency_development,autonomous
+P1566,Psychology,natural,Remember,RU,informed,competency_development,guided
+P1567,Physics,formal,Remember,RU,novice,skill_building,autonomous
+P1568,History,humanistic,Remember,RU,informed,skill_building,guided
+P1569,Physics,formal,Understand,RU,informed,competency_development,guided
+P1570,Physics,formal,Understand,RU,misinformed,skill_building,collaborative
+P1571,History,humanistic,Apply,AA,misinformed,conceptual_orientation,collaborative
+P1572,Computer Science,formal,Apply,AA,novice,competency_development,collaborative
+P1573,Biology,natural,Understand,RU,informed,conceptual_orientation,autonomous
+P1574,Computer Science,formal,Apply,AA,novice,conceptual_orientation,guided
+P1575,History,humanistic,Apply,AA,misinformed,competency_development,collaborative
+P1576,Art History,humanistic,Apply,AA,informed,competency_development,guided
+P1577,Sociology,applied,Understand,RU,misinformed,comprehensive_mastery,collaborative
+P1578,Computer Science,formal,Evaluate,EC,novice,competency_development,autonomous
+P1579,Literature,humanistic,Understand,RU,novice,conceptual_orientation,autonomous
+P1580,Ethics,humanistic,Remember,RU,informed,conceptual_orientation,collaborative
+P1581,Psychology,natural,Evaluate,EC,novice,competency_development,autonomous
+P1582,Ethics,humanistic,Remember,RU,novice,comprehensive_mastery,collaborative
+P1583,Biology,natural,Remember,RU,novice,competency_development,guided
+P1584,Biology,natural,Remember,RU,novice,skill_building,guided
+P1585,Art History,humanistic,Remember,RU,informed,competency_development,guided
+P1586,Sociology,applied,Create,EC,informed,competency_development,autonomous
+P1587,Computer Science,formal,Evaluate,EC,misinformed,conceptual_orientation,collaborative
+P1588,Mathematics,formal,Create,EC,informed,competency_development,guided
+P1589,Physics,formal,Evaluate,EC,informed,comprehensive_mastery,autonomous
+P1590,Psychology,natural,Create,EC,novice,conceptual_orientation,collaborative
+P1591,Psychology,natural,Apply,AA,informed,skill_building,guided
+P1592,Art History,humanistic,Remember,RU,novice,conceptual_orientation,guided
+P1593,Art History,humanistic,Create,EC,informed,competency_development,collaborative
+P1594,Literature,humanistic,Understand,RU,novice,conceptual_orientation,guided
+P1595,Physics,formal,Create,EC,novice,comprehensive_mastery,guided
+P1596,Physics,formal,Remember,RU,informed,competency_development,autonomous
+P1597,Biology,natural,Apply,AA,novice,competency_development,collaborative
+P1598,Art History,humanistic,Evaluate,EC,misinformed,conceptual_orientation,autonomous
+P1599,Computer Science,formal,Apply,AA,informed,comprehensive_mastery,autonomous
+P1600,Ethics,humanistic,Understand,RU,misinformed,competency_development,guided
+P1601,Literature,humanistic,Analyze,AA,novice,conceptual_orientation,autonomous
+P1602,Physics,formal,Remember,RU,misinformed,comprehensive_mastery,guided
+P1603,Biology,natural,Analyze,AA,misinformed,conceptual_orientation,guided
+P1604,Literature,humanistic,Understand,RU,novice,competency_development,collaborative
+P1605,Psychology,natural,Remember,RU,misinformed,conceptual_orientation,guided
+P1606,Sociology,applied,Create,EC,novice,competency_development,collaborative
+P1607,Psychology,natural,Evaluate,EC,novice,skill_building,collaborative
+P1608,Biology,natural,Understand,RU,novice,conceptual_orientation,collaborative
+P1609,Art History,humanistic,Evaluate,EC,informed,skill_building,collaborative
+P1610,Physics,formal,Create,EC,misinformed,skill_building,guided
+P1611,Ethics,humanistic,Understand,RU,misinformed,skill_building,collaborative
+P1612,History,humanistic,Remember,RU,informed,skill_building,autonomous
+P1613,Psychology,natural,Create,EC,misinformed,comprehensive_mastery,guided
+P1614,Literature,humanistic,Analyze,AA,novice,comprehensive_mastery,guided
+P1615,Literature,humanistic,Create,EC,misinformed,competency_development,guided
+P1616,Psychology,natural,Apply,AA,novice,competency_development,collaborative
+P1617,Physics,formal,Create,EC,novice,conceptual_orientation,guided
+P1618,Psychology,natural,Analyze,AA,informed,conceptual_orientation,guided
+P1619,Physics,formal,Apply,AA,informed,conceptual_orientation,collaborative
+P1620,Art History,humanistic,Analyze,AA,novice,comprehensive_mastery,autonomous
+P1621,Physics,formal,Understand,RU,novice,competency_development,autonomous
+P1622,History,humanistic,Understand,RU,novice,conceptual_orientation,autonomous
+P1623,Mathematics,formal,Analyze,AA,informed,conceptual_orientation,collaborative
+P1624,Psychology,natural,Apply,AA,misinformed,competency_development,collaborative
+P1625,Mathematics,formal,Remember,RU,informed,skill_building,collaborative
+P1626,Literature,humanistic,Analyze,AA,novice,competency_development,autonomous
+P1627,Literature,humanistic,Create,EC,informed,conceptual_orientation,guided
+P1628,Physics,formal,Remember,RU,novice,conceptual_orientation,collaborative
+P1629,Computer Science,formal,Evaluate,EC,novice,skill_building,autonomous
+P1630,Computer Science,formal,Understand,RU,informed,competency_development,autonomous
+P1631,Physics,formal,Remember,RU,novice,comprehensive_mastery,collaborative
+P1632,History,humanistic,Evaluate,EC,informed,competency_development,autonomous
+P1633,Art History,humanistic,Apply,AA,informed,conceptual_orientation,guided
+P1634,Sociology,applied,Create,EC,novice,competency_development,guided
+P1635,Literature,humanistic,Remember,RU,novice,competency_development,collaborative
+P1636,Computer Science,formal,Analyze,AA,informed,skill_building,guided
+P1637,Sociology,applied,Remember,RU,misinformed,comprehensive_mastery,collaborative
+P1638,Ethics,humanistic,Apply,AA,misinformed,skill_building,collaborative
+P1639,Art History,humanistic,Evaluate,EC,misinformed,competency_development,autonomous
+P1640,History,humanistic,Evaluate,EC,misinformed,conceptual_orientation,collaborative
+P1641,Sociology,applied,Remember,RU,novice,competency_development,autonomous
+P1642,Physics,formal,Remember,RU,novice,skill_building,collaborative
+P1643,Physics,formal,Remember,RU,informed,comprehensive_mastery,autonomous
+P1644,Psychology,natural,Apply,AA,misinformed,skill_building,autonomous
+P1645,Ethics,humanistic,Create,EC,novice,conceptual_orientation,autonomous
+P1646,Physics,formal,Evaluate,EC,misinformed,conceptual_orientation,collaborative
+P1647,Ethics,humanistic,Analyze,AA,informed,competency_development,guided
+P1648,Computer Science,formal,Evaluate,EC,novice,competency_development,guided
+P1649,History,humanistic,Remember,RU,informed,competency_development,collaborative
+P1650,Psychology,natural,Remember,RU,misinformed,comprehensive_mastery,guided
+P1651,Computer Science,formal,Remember,RU,novice,skill_building,collaborative
+P1652,Physics,formal,Apply,AA,novice,comprehensive_mastery,collaborative
+P1653,Literature,humanistic,Evaluate,EC,misinformed,conceptual_orientation,guided
+P1654,Sociology,applied,Understand,RU,misinformed,competency_development,autonomous
+P1655,Psychology,natural,Analyze,AA,novice,competency_development,collaborative
+P1656,Sociology,applied,Remember,RU,informed,conceptual_orientation,autonomous
+P1657,Psychology,natural,Create,EC,informed,competency_development,guided
+P1658,History,humanistic,Create,EC,informed,skill_building,guided
+P1659,Psychology,natural,Analyze,AA,informed,competency_development,guided
+P1660,Literature,humanistic,Create,EC,novice,competency_development,guided
+P1661,History,humanistic,Apply,AA,novice,skill_building,autonomous
+P1662,History,humanistic,Evaluate,EC,misinformed,conceptual_orientation,guided
+P1663,Ethics,humanistic,Remember,RU,misinformed,skill_building,collaborative
+P1664,History,humanistic,Evaluate,EC,informed,competency_development,collaborative
+P1665,Computer Science,formal,Evaluate,EC,informed,comprehensive_mastery,collaborative
+P1666,History,humanistic,Evaluate,EC,informed,conceptual_orientation,autonomous
+P1667,Art History,humanistic,Evaluate,EC,informed,conceptual_orientation,collaborative
+P1668,Art History,humanistic,Create,EC,informed,comprehensive_mastery,guided
+P1669,Mathematics,formal,Evaluate,EC,misinformed,conceptual_orientation,autonomous
+P1670,History,humanistic,Apply,AA,novice,competency_development,autonomous
+P1671,Literature,humanistic,Remember,RU,misinformed,skill_building,autonomous
+P1672,Literature,humanistic,Evaluate,EC,novice,comprehensive_mastery,guided
+P1673,Art History,humanistic,Create,EC,misinformed,conceptual_orientation,guided
+P1674,Ethics,humanistic,Analyze,AA,novice,conceptual_orientation,guided
+P1675,Psychology,natural,Apply,AA,novice,competency_development,guided
+P1676,Literature,humanistic,Evaluate,EC,novice,skill_building,autonomous
+P1677,Computer Science,formal,Create,EC,informed,competency_development,autonomous
+P1678,Sociology,applied,Analyze,AA,novice,skill_building,collaborative
+P1679,Literature,humanistic,Evaluate,EC,informed,conceptual_orientation,guided
+P1680,History,humanistic,Evaluate,EC,novice,conceptual_orientation,guided
+P1681,Physics,formal,Analyze,AA,novice,skill_building,autonomous
+P1682,Literature,humanistic,Create,EC,novice,conceptual_orientation,collaborative
+P1683,Literature,humanistic,Evaluate,EC,informed,competency_development,collaborative
+P1684,Psychology,natural,Create,EC,novice,comprehensive_mastery,guided
+P1685,Psychology,natural,Remember,RU,novice,competency_development,collaborative
+P1686,Ethics,humanistic,Create,EC,informed,competency_development,guided
+P1687,Biology,natural,Remember,RU,misinformed,conceptual_orientation,collaborative
+P1688,Biology,natural,Analyze,AA,novice,skill_building,autonomous
+P1689,Ethics,humanistic,Analyze,AA,informed,competency_development,collaborative
+P1690,History,humanistic,Understand,RU,novice,comprehensive_mastery,collaborative
+P1691,Physics,formal,Analyze,AA,informed,competency_development,autonomous
+P1692,Ethics,humanistic,Evaluate,EC,informed,comprehensive_mastery,autonomous
+P1693,History,humanistic,Create,EC,misinformed,competency_development,autonomous
+P1694,Literature,humanistic,Evaluate,EC,informed,conceptual_orientation,autonomous
+P1695,Literature,humanistic,Evaluate,EC,novice,conceptual_orientation,collaborative
+P1696,Computer Science,formal,Apply,AA,informed,conceptual_orientation,autonomous
+P1697,Biology,natural,Analyze,AA,novice,competency_development,guided
+P1698,Art History,humanistic,Remember,RU,misinformed,skill_building,guided
+P1699,Biology,natural,Create,EC,informed,competency_development,guided
+P1700,Sociology,applied,Evaluate,EC,misinformed,skill_building,autonomous
+P1701,Psychology,natural,Create,EC,informed,skill_building,autonomous
+P1702,Computer Science,formal,Remember,RU,novice,conceptual_orientation,autonomous
+P1703,History,humanistic,Create,EC,informed,conceptual_orientation,autonomous
+P1704,Art History,humanistic,Create,EC,misinformed,conceptual_orientation,collaborative
+P1705,Biology,natural,Understand,RU,misinformed,conceptual_orientation,guided
+P1706,Literature,humanistic,Analyze,AA,novice,conceptual_orientation,collaborative
+P1707,Mathematics,formal,Analyze,AA,novice,comprehensive_mastery,autonomous
+P1708,Sociology,applied,Evaluate,EC,novice,conceptual_orientation,collaborative
+P1709,Mathematics,formal,Remember,RU,informed,conceptual_orientation,collaborative
+P1710,Art History,humanistic,Evaluate,EC,novice,comprehensive_mastery,guided
+P1711,Computer Science,formal,Understand,RU,misinformed,competency_development,collaborative
+P1712,Art History,humanistic,Apply,AA,novice,conceptual_orientation,collaborative
+P1713,Psychology,natural,Understand,RU,novice,skill_building,guided
+P1714,History,humanistic,Remember,RU,novice,conceptual_orientation,guided
+P1715,Mathematics,formal,Create,EC,novice,skill_building,collaborative
+P1716,Art History,humanistic,Evaluate,EC,informed,competency_development,autonomous
+P1717,Mathematics,formal,Create,EC,misinformed,conceptual_orientation,guided
+P1718,Biology,natural,Analyze,AA,misinformed,skill_building,guided
+P1719,Sociology,applied,Apply,AA,novice,conceptual_orientation,autonomous
+P1720,Biology,natural,Evaluate,EC,misinformed,skill_building,collaborative
+P1721,Art History,humanistic,Create,EC,informed,competency_development,guided
+P1722,History,humanistic,Apply,AA,informed,skill_building,autonomous
+P1723,Physics,formal,Understand,RU,misinformed,comprehensive_mastery,guided
+P1724,Psychology,natural,Evaluate,EC,misinformed,comprehensive_mastery,autonomous
+P1725,Literature,humanistic,Analyze,AA,informed,competency_development,guided
+P1726,Physics,formal,Create,EC,misinformed,competency_development,autonomous
+P1727,Computer Science,formal,Analyze,AA,informed,comprehensive_mastery,autonomous
+P1728,Ethics,humanistic,Understand,RU,informed,comprehensive_mastery,autonomous
+P1729,History,humanistic,Create,EC,misinformed,conceptual_orientation,guided
+P1730,Computer Science,formal,Remember,RU,novice,comprehensive_mastery,autonomous
+P1731,Ethics,humanistic,Create,EC,informed,competency_development,collaborative
+P1732,Biology,natural,Remember,RU,misinformed,competency_development,collaborative
+P1733,Sociology,applied,Apply,AA,misinformed,conceptual_orientation,autonomous
+P1734,Physics,formal,Analyze,AA,novice,conceptual_orientation,guided
+P1735,Literature,humanistic,Create,EC,misinformed,skill_building,collaborative
+P1736,Physics,formal,Analyze,AA,misinformed,skill_building,autonomous
+P1737,Psychology,natural,Understand,RU,informed,skill_building,autonomous
+P1738,Computer Science,formal,Analyze,AA,informed,comprehensive_mastery,collaborative
+P1739,Art History,humanistic,Evaluate,EC,informed,skill_building,autonomous
+P1740,Biology,natural,Apply,AA,novice,skill_building,guided
+P1741,Ethics,humanistic,Create,EC,novice,comprehensive_mastery,guided
+P1742,Sociology,applied,Remember,RU,informed,skill_building,collaborative
+P1743,Ethics,humanistic,Remember,RU,informed,conceptual_orientation,guided
+P1744,Sociology,applied,Understand,RU,informed,comprehensive_mastery,guided
+P1745,Biology,natural,Evaluate,EC,novice,comprehensive_mastery,autonomous
+P1746,Mathematics,formal,Evaluate,EC,informed,comprehensive_mastery,collaborative
+P1747,Psychology,natural,Apply,AA,novice,competency_development,autonomous
+P1748,Ethics,humanistic,Understand,RU,misinformed,comprehensive_mastery,guided
+P1749,Biology,natural,Analyze,AA,informed,skill_building,autonomous
+P1750,Ethics,humanistic,Create,EC,informed,skill_building,guided
+P1751,Computer Science,formal,Evaluate,EC,misinformed,competency_development,collaborative
+P1752,Psychology,natural,Apply,AA,informed,competency_development,autonomous
+P1753,Physics,formal,Apply,AA,misinformed,skill_building,collaborative
+P1754,Physics,formal,Create,EC,novice,competency_development,guided
+P1755,Computer Science,formal,Evaluate,EC,informed,conceptual_orientation,guided
+P1756,Sociology,applied,Create,EC,misinformed,conceptual_orientation,collaborative
+P1757,Mathematics,formal,Analyze,AA,misinformed,comprehensive_mastery,autonomous
+P1758,Mathematics,formal,Analyze,AA,informed,skill_building,collaborative
+P1759,Mathematics,formal,Evaluate,EC,informed,comprehensive_mastery,autonomous
+P1760,Psychology,natural,Apply,AA,novice,conceptual_orientation,guided
+P1761,Mathematics,formal,Evaluate,EC,informed,skill_building,autonomous
+P1762,Literature,humanistic,Create,EC,novice,skill_building,guided
+P1763,Psychology,natural,Understand,RU,misinformed,conceptual_orientation,autonomous
+P1764,Literature,humanistic,Evaluate,EC,informed,comprehensive_mastery,guided
+P1765,Art History,humanistic,Analyze,AA,novice,conceptual_orientation,autonomous
+P1766,Ethics,humanistic,Remember,RU,novice,skill_building,guided
+P1767,Sociology,applied,Apply,AA,informed,competency_development,autonomous
+P1768,Mathematics,formal,Understand,RU,misinformed,skill_building,autonomous
+P1769,Art History,humanistic,Remember,RU,misinformed,competency_development,guided
+P1770,Computer Science,formal,Evaluate,EC,misinformed,skill_building,collaborative
+P1771,History,humanistic,Create,EC,informed,comprehensive_mastery,guided
+P1772,Computer Science,formal,Remember,RU,novice,comprehensive_mastery,guided
+P1773,Literature,humanistic,Analyze,AA,novice,competency_development,guided
+P1774,Sociology,applied,Understand,RU,informed,conceptual_orientation,autonomous
+P1775,Art History,humanistic,Apply,AA,misinformed,competency_development,guided
+P1776,Computer Science,formal,Create,EC,misinformed,comprehensive_mastery,guided
+P1777,Computer Science,formal,Evaluate,EC,novice,skill_building,collaborative
+P1778,Biology,natural,Understand,RU,misinformed,skill_building,guided
+P1779,Computer Science,formal,Create,EC,misinformed,skill_building,autonomous
+P1780,Computer Science,formal,Understand,RU,novice,comprehensive_mastery,guided
+P1781,History,humanistic,Analyze,AA,informed,skill_building,collaborative
+P1782,Mathematics,formal,Analyze,AA,misinformed,conceptual_orientation,collaborative
+P1783,Sociology,applied,Analyze,AA,novice,comprehensive_mastery,collaborative
+P1784,Ethics,humanistic,Apply,AA,misinformed,competency_development,autonomous
+P1785,Ethics,humanistic,Create,EC,novice,conceptual_orientation,collaborative
+P1786,Physics,formal,Apply,AA,misinformed,conceptual_orientation,autonomous
+P1787,History,humanistic,Analyze,AA,novice,skill_building,autonomous
+P1788,Computer Science,formal,Create,EC,novice,skill_building,autonomous
+P1789,Art History,humanistic,Apply,AA,misinformed,skill_building,collaborative
+P1790,Art History,humanistic,Understand,RU,misinformed,comprehensive_mastery,autonomous
+P1791,Computer Science,formal,Analyze,AA,misinformed,skill_building,collaborative
+P1792,Literature,humanistic,Understand,RU,novice,comprehensive_mastery,collaborative
+P1793,Sociology,applied,Evaluate,EC,informed,competency_development,collaborative
+P1794,Computer Science,formal,Create,EC,informed,comprehensive_mastery,autonomous
+P1795,Mathematics,formal,Remember,RU,novice,conceptual_orientation,autonomous
+P1796,Sociology,applied,Analyze,AA,novice,competency_development,collaborative
+P1797,Art History,humanistic,Create,EC,misinformed,competency_development,autonomous
+P1798,Computer Science,formal,Create,EC,informed,conceptual_orientation,collaborative
+P1799,Psychology,natural,Understand,RU,informed,comprehensive_mastery,autonomous
+P1800,History,humanistic,Remember,RU,misinformed,skill_building,autonomous
+P1801,Art History,humanistic,Apply,AA,novice,skill_building,collaborative
+P1802,Biology,natural,Remember,RU,misinformed,competency_development,guided
+P1803,Physics,formal,Understand,RU,informed,comprehensive_mastery,autonomous
+P1804,Computer Science,formal,Apply,AA,novice,skill_building,collaborative
+P1805,Ethics,humanistic,Analyze,AA,novice,comprehensive_mastery,guided
+P1806,Ethics,humanistic,Evaluate,EC,novice,competency_development,collaborative
+P1807,Psychology,natural,Create,EC,informed,competency_development,collaborative
+P1808,Ethics,humanistic,Apply,AA,informed,skill_building,autonomous
+P1809,History,humanistic,Create,EC,novice,skill_building,autonomous
+P1810,Literature,humanistic,Create,EC,novice,comprehensive_mastery,guided
+P1811,Sociology,applied,Create,EC,misinformed,conceptual_orientation,autonomous
+P1812,History,humanistic,Create,EC,novice,competency_development,guided
+P1813,History,humanistic,Analyze,AA,novice,competency_development,guided
+P1814,Art History,humanistic,Analyze,AA,misinformed,competency_development,collaborative
+P1815,Art History,humanistic,Remember,RU,informed,comprehensive_mastery,collaborative
+P1816,Computer Science,formal,Analyze,AA,misinformed,skill_building,autonomous
+P1817,Psychology,natural,Create,EC,novice,conceptual_orientation,autonomous
+P1818,Art History,humanistic,Apply,AA,novice,competency_development,guided
+P1819,Ethics,humanistic,Create,EC,misinformed,conceptual_orientation,guided
+P1820,History,humanistic,Remember,RU,informed,comprehensive_mastery,guided
+P1821,History,humanistic,Remember,RU,novice,comprehensive_mastery,autonomous
+P1822,Computer Science,formal,Remember,RU,novice,skill_building,guided
+P1823,Computer Science,formal,Apply,AA,misinformed,skill_building,guided
+P1824,Computer Science,formal,Create,EC,novice,skill_building,collaborative
+P1825,Physics,formal,Apply,AA,novice,comprehensive_mastery,guided
+P1826,Mathematics,formal,Evaluate,EC,novice,comprehensive_mastery,autonomous
+P1827,History,humanistic,Apply,AA,novice,conceptual_orientation,collaborative
+P1828,Physics,formal,Evaluate,EC,misinformed,skill_building,collaborative
+P1829,Biology,natural,Evaluate,EC,novice,comprehensive_mastery,collaborative
+P1830,Computer Science,formal,Understand,RU,misinformed,competency_development,autonomous
+P1831,Sociology,applied,Evaluate,EC,informed,skill_building,guided
+P1832,Mathematics,formal,Analyze,AA,informed,conceptual_orientation,guided
+P1833,Computer Science,formal,Evaluate,EC,novice,comprehensive_mastery,guided
+P1834,Physics,formal,Evaluate,EC,novice,conceptual_orientation,collaborative
+P1835,Literature,humanistic,Create,EC,misinformed,comprehensive_mastery,collaborative
+P1836,Art History,humanistic,Evaluate,EC,misinformed,comprehensive_mastery,collaborative
+P1837,History,humanistic,Remember,RU,novice,skill_building,autonomous
+P1838,Mathematics,formal,Apply,AA,informed,conceptual_orientation,guided
+P1839,Ethics,humanistic,Evaluate,EC,novice,conceptual_orientation,autonomous
+P1840,Art History,humanistic,Apply,AA,misinformed,skill_building,autonomous
+P1841,Psychology,natural,Evaluate,EC,misinformed,comprehensive_mastery,guided
+P1842,Computer Science,formal,Remember,RU,novice,skill_building,autonomous
+P1843,Art History,humanistic,Evaluate,EC,novice,skill_building,autonomous
+P1844,Sociology,applied,Analyze,AA,informed,competency_development,collaborative
+P1845,History,humanistic,Analyze,AA,misinformed,skill_building,autonomous
+P1846,History,humanistic,Analyze,AA,informed,conceptual_orientation,autonomous
+P1847,Physics,formal,Understand,RU,informed,skill_building,autonomous
+P1848,Biology,natural,Understand,RU,informed,skill_building,autonomous
+P1849,History,humanistic,Analyze,AA,informed,conceptual_orientation,guided
+P1850,Biology,natural,Evaluate,EC,misinformed,conceptual_orientation,collaborative
+P1851,Biology,natural,Understand,RU,informed,competency_development,collaborative
+P1852,Sociology,applied,Create,EC,informed,skill_building,autonomous
+P1853,History,humanistic,Evaluate,EC,novice,comprehensive_mastery,collaborative
+P1854,Biology,natural,Understand,RU,misinformed,competency_development,autonomous
+P1855,History,humanistic,Remember,RU,misinformed,conceptual_orientation,collaborative
+P1856,Sociology,applied,Evaluate,EC,novice,conceptual_orientation,guided
+P1857,Biology,natural,Remember,RU,informed,comprehensive_mastery,collaborative
+P1858,Ethics,humanistic,Apply,AA,informed,competency_development,guided
+P1859,Ethics,humanistic,Analyze,AA,novice,conceptual_orientation,collaborative
+P1860,Art History,humanistic,Evaluate,EC,misinformed,competency_development,collaborative
+P1861,Mathematics,formal,Evaluate,EC,misinformed,skill_building,autonomous
+P1862,Sociology,applied,Apply,AA,informed,comprehensive_mastery,collaborative
+P1863,Sociology,applied,Evaluate,EC,novice,competency_development,guided
+P1864,Ethics,humanistic,Understand,RU,novice,skill_building,collaborative
+P1865,Ethics,humanistic,Analyze,AA,misinformed,comprehensive_mastery,collaborative
+P1866,Literature,humanistic,Evaluate,EC,informed,comprehensive_mastery,autonomous
+P1867,Sociology,applied,Evaluate,EC,novice,comprehensive_mastery,guided
+P1868,Mathematics,formal,Apply,AA,novice,conceptual_orientation,guided
+P1869,Ethics,humanistic,Evaluate,EC,novice,comprehensive_mastery,autonomous
+P1870,History,humanistic,Understand,RU,novice,comprehensive_mastery,autonomous
+P1871,Mathematics,formal,Apply,AA,novice,comprehensive_mastery,autonomous
+P1872,Computer Science,formal,Evaluate,EC,misinformed,comprehensive_mastery,collaborative
+P1873,Mathematics,formal,Evaluate,EC,novice,skill_building,autonomous
+P1874,History,humanistic,Apply,AA,informed,competency_development,guided
+P1875,Art History,humanistic,Apply,AA,misinformed,comprehensive_mastery,collaborative
+P1876,Physics,formal,Analyze,AA,misinformed,competency_development,guided
+P1877,Computer Science,formal,Understand,RU,informed,skill_building,guided
+P1878,Ethics,humanistic,Apply,AA,novice,comprehensive_mastery,autonomous
+P1879,Biology,natural,Understand,RU,misinformed,skill_building,autonomous
+P1880,History,humanistic,Evaluate,EC,informed,comprehensive_mastery,guided
+P1881,Computer Science,formal,Create,EC,informed,conceptual_orientation,autonomous
+P1882,Physics,formal,Apply,AA,misinformed,comprehensive_mastery,autonomous
+P1883,Psychology,natural,Remember,RU,misinformed,conceptual_orientation,autonomous
+P1884,Physics,formal,Apply,AA,novice,conceptual_orientation,guided
+P1885,Art History,humanistic,Analyze,AA,novice,conceptual_orientation,guided
+P1886,Mathematics,formal,Apply,AA,informed,skill_building,autonomous
+P1887,Computer Science,formal,Apply,AA,novice,comprehensive_mastery,guided
+P1888,Art History,humanistic,Analyze,AA,novice,conceptual_orientation,collaborative
+P1889,Sociology,applied,Evaluate,EC,informed,comprehensive_mastery,guided
+P1890,Psychology,natural,Analyze,AA,novice,skill_building,autonomous
+P1891,Mathematics,formal,Understand,RU,informed,conceptual_orientation,collaborative
+P1892,Art History,humanistic,Analyze,AA,misinformed,competency_development,guided
+P1893,Mathematics,formal,Understand,RU,misinformed,competency_development,collaborative
+P1894,Physics,formal,Understand,RU,misinformed,comprehensive_mastery,autonomous
+P1895,Literature,humanistic,Evaluate,EC,informed,competency_development,guided
+P1896,Biology,natural,Create,EC,misinformed,conceptual_orientation,guided
+P1897,Biology,natural,Analyze,AA,novice,comprehensive_mastery,collaborative
+P1898,Biology,natural,Remember,RU,novice,comprehensive_mastery,collaborative
+P1899,Literature,humanistic,Apply,AA,informed,comprehensive_mastery,autonomous
+P1900,Literature,humanistic,Evaluate,EC,misinformed,skill_building,collaborative
+P1901,Computer Science,formal,Evaluate,EC,novice,conceptual_orientation,autonomous
+P1902,Literature,humanistic,Understand,RU,novice,skill_building,autonomous
+P1903,Ethics,humanistic,Remember,RU,novice,skill_building,autonomous
+P1904,Physics,formal,Understand,RU,informed,comprehensive_mastery,collaborative
+P1905,Literature,humanistic,Understand,RU,misinformed,conceptual_orientation,guided
+P1906,Ethics,humanistic,Analyze,AA,novice,competency_development,autonomous
+P1907,History,humanistic,Create,EC,informed,conceptual_orientation,guided
+P1908,Physics,formal,Evaluate,EC,informed,competency_development,collaborative
+P1909,Art History,humanistic,Remember,RU,informed,comprehensive_mastery,autonomous
+P1910,Psychology,natural,Create,EC,novice,skill_building,collaborative
+P1911,Physics,formal,Create,EC,novice,comprehensive_mastery,autonomous
+P1912,Sociology,applied,Understand,RU,novice,comprehensive_mastery,guided
+P1913,Literature,humanistic,Evaluate,EC,novice,comprehensive_mastery,collaborative
+P1914,Psychology,natural,Apply,AA,novice,comprehensive_mastery,autonomous
+P1915,History,humanistic,Analyze,AA,novice,comprehensive_mastery,collaborative
+P1916,Biology,natural,Understand,RU,novice,conceptual_orientation,guided
+P1917,Mathematics,formal,Evaluate,EC,misinformed,competency_development,autonomous
+P1918,Biology,natural,Understand,RU,informed,competency_development,guided
+P1919,Mathematics,formal,Create,EC,misinformed,comprehensive_mastery,collaborative
+P1920,Psychology,natural,Remember,RU,novice,comprehensive_mastery,autonomous
+P1921,Computer Science,formal,Create,EC,misinformed,comprehensive_mastery,autonomous
+P1922,Biology,natural,Evaluate,EC,informed,conceptual_orientation,guided
+P1923,Literature,humanistic,Create,EC,novice,comprehensive_mastery,collaborative
+P1924,Literature,humanistic,Remember,RU,misinformed,conceptual_orientation,autonomous
+P1925,Literature,humanistic,Remember,RU,misinformed,competency_development,collaborative
+P1926,Sociology,applied,Create,EC,misinformed,skill_building,guided
+P1927,Literature,humanistic,Apply,AA,novice,comprehensive_mastery,guided
+P1928,Sociology,applied,Analyze,AA,misinformed,competency_development,collaborative
+P1929,Sociology,applied,Analyze,AA,misinformed,comprehensive_mastery,collaborative
+P1930,Ethics,humanistic,Understand,RU,misinformed,comprehensive_mastery,autonomous
+P1931,Mathematics,formal,Understand,RU,novice,skill_building,collaborative
+P1932,Mathematics,formal,Analyze,AA,novice,conceptual_orientation,collaborative
+P1933,Biology,natural,Evaluate,EC,misinformed,comprehensive_mastery,guided
+P1934,History,humanistic,Remember,RU,novice,comprehensive_mastery,collaborative
+P1935,Mathematics,formal,Create,EC,novice,conceptual_orientation,autonomous
+P1936,History,humanistic,Create,EC,informed,skill_building,autonomous
+P1937,Computer Science,formal,Evaluate,EC,misinformed,skill_building,autonomous
+P1938,Psychology,natural,Evaluate,EC,misinformed,skill_building,collaborative
+P1939,Ethics,humanistic,Create,EC,informed,comprehensive_mastery,guided
+P1940,Sociology,applied,Analyze,AA,informed,competency_development,guided
+P1941,Art History,humanistic,Evaluate,EC,informed,comprehensive_mastery,guided
+P1942,Literature,humanistic,Remember,RU,novice,conceptual_orientation,guided
+P1943,Literature,humanistic,Apply,AA,misinformed,comprehensive_mastery,autonomous
+P1944,Sociology,applied,Analyze,AA,novice,skill_building,guided
+P1945,Computer Science,formal,Remember,RU,novice,comprehensive_mastery,collaborative
+P1946,Biology,natural,Apply,AA,informed,comprehensive_mastery,collaborative
+P1947,Ethics,humanistic,Analyze,AA,novice,competency_development,collaborative
+P1948,Computer Science,formal,Apply,AA,misinformed,competency_development,guided
+P1949,Computer Science,formal,Evaluate,EC,informed,competency_development,collaborative
+P1950,Mathematics,formal,Create,EC,informed,comprehensive_mastery,autonomous
+P1951,Biology,natural,Remember,RU,novice,conceptual_orientation,collaborative
+P1952,Literature,humanistic,Apply,AA,informed,competency_development,collaborative
+P1953,Ethics,humanistic,Evaluate,EC,novice,conceptual_orientation,collaborative
+P1954,History,humanistic,Remember,RU,informed,conceptual_orientation,autonomous
+P1955,Art History,humanistic,Understand,RU,novice,conceptual_orientation,collaborative
+P1956,Mathematics,formal,Understand,RU,novice,competency_development,collaborative
+P1957,History,humanistic,Remember,RU,misinformed,conceptual_orientation,autonomous
+P1958,Sociology,applied,Analyze,AA,novice,conceptual_orientation,autonomous
+P1959,Computer Science,formal,Understand,RU,informed,comprehensive_mastery,guided
+P1960,Biology,natural,Apply,AA,novice,comprehensive_mastery,collaborative
+P1961,Computer Science,formal,Understand,RU,misinformed,conceptual_orientation,collaborative
+P1962,Literature,humanistic,Apply,AA,novice,skill_building,collaborative
+P1963,Sociology,applied,Evaluate,EC,informed,skill_building,autonomous
+P1964,Sociology,applied,Evaluate,EC,misinformed,competency_development,collaborative
+P1965,Art History,humanistic,Analyze,AA,misinformed,comprehensive_mastery,autonomous
+P1966,Mathematics,formal,Remember,RU,misinformed,skill_building,collaborative
+P1967,Biology,natural,Create,EC,informed,comprehensive_mastery,collaborative
+P1968,Literature,humanistic,Remember,RU,informed,comprehensive_mastery,autonomous
+P1969,Ethics,humanistic,Apply,AA,novice,comprehensive_mastery,collaborative
+P1970,Art History,humanistic,Understand,RU,informed,competency_development,guided
+P1971,Ethics,humanistic,Remember,RU,informed,skill_building,autonomous
+P1972,Ethics,humanistic,Remember,RU,novice,comprehensive_mastery,guided
+P1973,Mathematics,formal,Analyze,AA,misinformed,skill_building,autonomous
+P1974,Sociology,applied,Create,EC,novice,conceptual_orientation,collaborative
+P1975,Ethics,humanistic,Remember,RU,misinformed,skill_building,guided
+P1976,Psychology,natural,Understand,RU,misinformed,competency_development,collaborative
+P1977,Physics,formal,Apply,AA,informed,comprehensive_mastery,guided
+P1978,Physics,formal,Create,EC,novice,skill_building,autonomous
+P1979,Art History,humanistic,Analyze,AA,misinformed,conceptual_orientation,guided
+P1980,Ethics,humanistic,Understand,RU,informed,skill_building,collaborative
+P1981,Mathematics,formal,Analyze,AA,novice,competency_development,autonomous
+P1982,Physics,formal,Analyze,AA,novice,comprehensive_mastery,collaborative
+P1983,Biology,natural,Apply,AA,informed,conceptual_orientation,autonomous
+P1984,Literature,humanistic,Evaluate,EC,informed,skill_building,guided
+P1985,Biology,natural,Understand,RU,misinformed,skill_building,collaborative
+P1986,Psychology,natural,Remember,RU,informed,skill_building,autonomous
+P1987,Mathematics,formal,Apply,AA,novice,conceptual_orientation,autonomous
+P1988,Physics,formal,Evaluate,EC,novice,comprehensive_mastery,collaborative
+P1989,Biology,natural,Apply,AA,informed,skill_building,guided
+P1990,Biology,natural,Create,EC,novice,competency_development,autonomous
+P1991,History,humanistic,Remember,RU,informed,conceptual_orientation,collaborative
+P1992,Sociology,applied,Apply,AA,misinformed,competency_development,guided
+P1993,Literature,humanistic,Remember,RU,novice,skill_building,collaborative
+P1994,Biology,natural,Apply,AA,misinformed,comprehensive_mastery,guided
+P1995,Ethics,humanistic,Analyze,AA,novice,comprehensive_mastery,collaborative
+P1996,Physics,formal,Evaluate,EC,misinformed,competency_development,guided
+P1997,Literature,humanistic,Understand,RU,misinformed,conceptual_orientation,autonomous
+P1998,Psychology,natural,Create,EC,misinformed,skill_building,collaborative
+P1999,Psychology,natural,Evaluate,EC,informed,competency_development,collaborative
+P2000,Ethics,humanistic,Evaluate,EC,informed,conceptual_orientation,collaborative
