@@ -1,0 +1,32 @@
+Data and documentation license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 The Teaching Signal authors
+Portions copyright (c) 2026 The pedagogical_adaptivity_in_LLM_tutors authors
+
+This license covers:
+
+  - the CSV files in src/teachingsignal/domains/tutoring/data/
+  - the documentation: README.md, the files in docs/ and the other *.md files
+  - the text cells of the notebooks in examples/
+
+The source code is NOT covered by this license. It is licensed under the MIT
+License (see the LICENSE file).
+
+Source of the data: the repository released with arXiv:2610.12125,
+https://github.com/MrEricPraline/pedagogical_adaptivity_in_LLM_tutors, also
+under CC BY 4.0. Changes: only case conditions, option letters and scores were
+kept, and they were rearranged as CSV files. The case narratives and the texts
+written by the models are not included.
+
+Notice: the option letters in decisions_audited_model.csv were obtained from Gemini
+through the Gemini API. Google's terms say that its services may not be used to
+develop models that compete with them: https://ai.google.dev/gemini-api/terms
+
+You may share and adapt this material for any purpose, even commercially, if
+you give appropriate credit, link to the license and say if you made changes.
+
+This summary is not a substitute for the license. Full legal text:
+
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+SPDX-License-Identifier: CC-BY-4.0
