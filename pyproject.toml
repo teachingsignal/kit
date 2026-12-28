@@ -28,7 +28,7 @@ dev = ["pytest>=7", "ruff", "nbformat", "nbconvert", "ipykernel"]
 
 [project.urls]
 Homepage = "https://teachingsignal.com"
-Repository = "https://github.com/teachingsignal/teachingsignal"
+Repository = "https://github.com/teachingsignal/kit"
 Paper = "https://arxiv.org/abs/2610.12125"
 
 [tool.setuptools.dynamic]
