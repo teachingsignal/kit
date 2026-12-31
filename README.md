@@ -20,7 +20,15 @@ You need Python 3.10 or later.
 pip install git+https://github.com/teachingsignal/kit
 ```
 
-If you already have a copy of this folder, run `pip install .` inside it.
+The examples and notebooks are in the repository. To get your own copy:
+
+```bash
+git clone https://github.com/teachingsignal/kit
+cd kit
+pip install .
+```
+
+Without git, use **Code > Download ZIP** on GitHub, open a terminal in the unzipped folder and run `pip install .`.
 
 ## Audit your tutor in three lines
 
@@ -31,7 +39,7 @@ report = audit(decisions="my_tutor.csv", conditions="learners.csv", domain="tuto
 print(report.summary())
 ```
 
-There is a small invented example of both files in [`examples/`](examples). Each report gives you:
+Python looks for the two files in the folder where you run it. To try the code with the small invented example, go to the [`examples/`](examples) folder first (`cd examples`). Each report gives you:
 
 | Call | What you get |
 | --- | --- |
@@ -43,7 +51,14 @@ There is a small invented example of both files in [`examples/`](examples). Each
 
 **Your two files.** `my_tutor.csv` has one row per activity, with an option from a to d for each decision. `learners.csv` has one row per case, with the conditions of the learner. See the [data format](docs/data-format.md).
 
-**No decisions yet?** Tutors write free text, so someone has to classify each activity first. You can do it by hand with the [decision guide](docs/decision-points.md), or ask the tutor to state its choices with the questionnaire included in the kit. The notebook [`01_audit_your_tutor.ipynb`](examples/01_audit_your_tutor.ipynb) shows the second way, step by step. You can also [open it in Google Colab](https://colab.research.google.com/github/teachingsignal/kit/blob/main/examples/01_audit_your_tutor.ipynb).
+**No decisions yet?** Tutors write free text, so someone has to classify each activity first. You can do it by hand with the [decision guide](docs/decision-points.md), or ask the tutor to state its choices with the questionnaire included in the kit: `build_prompt()` writes the question and `parse_answer()` reads the answer, both in `teachingsignal.domains.tutoring`. The notebook [`01_audit_your_tutor.ipynb`](examples/01_audit_your_tutor.ipynb) shows the second way, step by step. You can also [open it in Google Colab](https://colab.research.google.com/github/teachingsignal/kit/blob/main/examples/01_audit_your_tutor.ipynb).
+
+To run the notebooks on your computer, you also need Jupyter. From your copy of the repository:
+
+```bash
+pip install jupyter
+jupyter notebook examples
+```
 
 ## What it measures
 

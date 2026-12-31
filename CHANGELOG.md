@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- `parse_answer()` reads answers copied from chats that add Markdown escapes, such as ChatGPT.
+- README: how to get a copy of the repository, run the example and open the notebooks.
+- Limitations: cases that pair an advanced stage with a basic goal.
 - Documentation: a page on the theoretical basis, and a link to the research note.
 
 ## 0.1.0 (2026-12-28)

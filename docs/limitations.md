@@ -16,6 +16,8 @@ Read this page before you share a result.
 
 **Descriptions change the result.** The case template in the kit is not the text used in the paper. It states the same case conditions in fixed, shorter wording. Scores obtained with it are not directly comparable to the scores in the paper. To compare tutors, run each one on the same descriptions with the same settings.
 
+**Some cases ask for two things at once.** The 2,000 cases combine all the conditions, so some pair an advanced stage of the course with a basic goal, such as recalling facts. A tutor that follows the stage can then score low in `content_level`, which looks only at the goal and at what the learner knows. Read those answers before you call them a mistake.
+
 **Few cases say little.** With a handful of cases, a small difference from the random baseline may be chance. The kit does not calculate statistical significance.
 
 **It covers ten subjects and one way of describing learners.** The five conditions leave out much that matters, such as motivation, disability, language and age.

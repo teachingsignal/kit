@@ -8,6 +8,7 @@ through the API of each model.
 from __future__ import annotations
 
 import json
+import re
 from collections.abc import Mapping
 
 from ...framework import AuditError
@@ -81,11 +82,25 @@ def build_prompt(case: Mapping[str, str] | str) -> str:
     return f"Learner case:\n\n{description}\n\n{TASK}\n\n{ANSWER_FORMAT}"
 
 
+def _load(text: str) -> object:
+    """Read JSON, also when a chat copied it as Markdown.
+
+    The copy button of some chats ends each line with a backslash, writes spaces
+    as ``&#x20;`` and escapes characters such as ``_``. None of the backslashes
+    removed here is valid in JSON, and a valid answer is never changed.
+    """
+    try:
+        return json.loads(text)
+    except ValueError:
+        text = text.replace("&#x20;", " ")
+        return json.loads(re.sub(r'\\(["\\/bfnrtu])|\\', lambda m: m[0] if m[1] else "", text))
+
+
 def parse_answer(case_id: str, answer: str) -> list[dict[str, object]]:
     """Turn the tutor's answer into rows ready for ``audit``."""
     start, end = answer.find("{"), answer.rfind("}")
     try:
-        activities = json.loads(answer[start : end + 1])["activities"]
+        activities = _load(answer[start : end + 1])["activities"]
         if not activities:
             raise ValueError("the list of activities is empty")
         return [
