@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Documentation: a page on the theoretical basis, and a link to the research note.
+
 ## 0.1.0 (2026-12-28)
 
 First version.
