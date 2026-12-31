@@ -2,7 +2,7 @@
 
 Open audit kit for the pedagogical decisions of AI tutors.
 
-> **Use it to diagnose, not as a training target.** In [an earlier study](https://arxiv.org/abs/2610.12125), optimizing this score made the tutor worse: it gave every activity the same treatment, and educators rated it lower.
+> **Use it to diagnose, not as a training target.** In [an earlier study](https://arxiv.org/abs/2610.12125), optimizing this score made the tutor worse: it gave every activity the same treatment, and educators rated it lower. A [research note](https://teachingsignal.com/research-note) explains what happened and why.
 
 An AI tutor makes teaching decisions all the time: how hard the content is, what the student does, how much help to give. This kit answers three questions about them:
 
@@ -67,7 +67,7 @@ Five conditions of the case:
 | `bloom` | Remember, Understand, Apply, Analyze, Evaluate, Create |
 | `subject` | ten subjects in four families: formal, natural, humanistic, applied |
 
-Each option scores between -1 and +1 for the conditions of the case. The [method](docs/method.md) explains how.
+Each option scores between -1 and +1 for the conditions of the case. The [method](docs/method.md) explains how, and the [theoretical basis](docs/theory.md) explains why these decisions and conditions.
 
 ## What it does not measure
 
