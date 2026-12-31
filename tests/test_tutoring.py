@@ -85,6 +85,21 @@ def test_prompt_and_answer():
     assert audit(rows, [case], domain="tutoring").sequence()[-1]["repetition"] == 1
 
 
+def test_answer_copied_as_markdown():
+    activity = {d: {"selection": "b", "description": 'Say "why", a/b'} for d in DECISIONS}
+    plain = json.dumps({"activities": [activity] * 5}, indent=2)
+    copied = "\n".join(
+        "&#x20;" * (len(line) > len(line.lstrip())) + line[1:] + "\\"
+        if line.startswith(" ")
+        else line + "\\"
+        for line in plain.split("\n")
+    )
+    for text in (copied, copied.replace("\n", "\r\n"), copied.replace("_", "\\_")):
+        with pytest.raises(json.JSONDecodeError):
+            json.loads(text)
+        assert tutoring.parse_answer("P1", text) == tutoring.parse_answer("P1", plain)
+
+
 @pytest.mark.parametrize(
     "answer", ["", "no json", '{"activities": []}', '{"activities": [{}]}', "[1]"]
 )
